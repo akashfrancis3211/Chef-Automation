@@ -1,0 +1,6014 @@
+{
+  "name": "francis91",
+  "normal": {
+    "tags": [
+
+    ]
+  },
+  "default": {
+    "audit": {
+      "inspec_backend_cache": true,
+      "reporter": null,
+      "fetcher": null,
+      "insecure": null,
+      "quiet": false,
+      "profiles": {
+
+      },
+      "inputs": {
+
+      },
+      "attributes": {
+
+      },
+      "waiver_file": null,
+      "json_file": {
+        "location": "/var/chef/compliance_reports/compliance-20260413072549.json"
+      },
+      "run_time_limit": 1.0,
+      "result_message_limit": 10000,
+      "result_include_backtrace": false,
+      "control_results_limit": 50,
+      "chef_node_attribute_enabled": true,
+      "compliance_phase": false,
+      "interval": {
+        "enabled": false,
+        "time": 1440
+      }
+    }
+  },
+  "automatic": {
+    "kernel": {
+      "name": "Linux",
+      "release": "6.1.166-197.305.amzn2023.x86_64",
+      "version": "#1 SMP PREEMPT_DYNAMIC Mon Mar 23 09:53:26 UTC 2026",
+      "machine": "x86_64",
+      "processor": "x86_64",
+      "os": "GNU/Linux",
+      "modules": {
+        "ata_piix": {
+          "size": "45056",
+          "refcount": "0",
+          "version": "2.13"
+        },
+        "libata": {
+          "size": "413696",
+          "refcount": "1",
+          "version": "3.00"
+        },
+        "scsi_mod": {
+          "size": "290816",
+          "refcount": "1"
+        },
+        "ghash_clmulni_intel": {
+          "size": "16384",
+          "refcount": "0"
+        },
+        "nls_ascii": {
+          "size": "16384",
+          "refcount": "1"
+        },
+        "nls_cp437": {
+          "size": "20480",
+          "refcount": "1"
+        },
+        "vfat": {
+          "size": "24576",
+          "refcount": "1"
+        },
+        "fat": {
+          "size": "86016",
+          "refcount": "1"
+        },
+        "scsi_common": {
+          "size": "16384",
+          "refcount": "2"
+        },
+        "i8042": {
+          "size": "45056",
+          "refcount": "0"
+        },
+        "serio": {
+          "size": "28672",
+          "refcount": "3"
+        },
+        "button": {
+          "size": "24576",
+          "refcount": "0"
+        },
+        "sunrpc": {
+          "size": "700416",
+          "refcount": "1"
+        },
+        "fuse": {
+          "size": "184320",
+          "refcount": "1"
+        },
+        "loop": {
+          "size": "36864",
+          "refcount": "0"
+        },
+        "sch_fq_codel": {
+          "size": "20480",
+          "refcount": "2"
+        },
+        "dm_mod": {
+          "size": "188416",
+          "refcount": "0"
+        },
+        "configfs": {
+          "size": "57344",
+          "refcount": "1",
+          "version": "0.0.2"
+        },
+        "dmi_sysfs": {
+          "size": "20480",
+          "refcount": "0"
+        },
+        "crc32_pclmul": {
+          "size": "16384",
+          "refcount": "0"
+        },
+        "crc32c_intel": {
+          "size": "24576",
+          "refcount": "0"
+        }
+      }
+    },
+    "memory": {
+      "swap": {
+        "cached": "0kB",
+        "total": "0kB",
+        "free": "0kB"
+      },
+      "hugepages": {
+        "total": "0",
+        "free": "0",
+        "reserved": "0",
+        "surplus": "0"
+      },
+      "directmap": {
+        "4k": "69632kB",
+        "2M": "978944kB"
+      },
+      "total": "984412kB",
+      "free": "487228kB",
+      "available": "642604kB",
+      "buffers": "2168kB",
+      "cached": "262604kB",
+      "active": "114256kB",
+      "inactive": "267720kB",
+      "dirty": "1124kB",
+      "writeback": "0kB",
+      "anon_pages": "117204kB",
+      "mapped": "55264kB",
+      "slab": "68856kB",
+      "slab_reclaimable": "37220kB",
+      "slab_unreclaim": "31636kB",
+      "page_tables": "2548kB",
+      "nfs_unstable": "0kB",
+      "bounce": "0kB",
+      "commit_limit": "492204kB",
+      "committed_as": "371348kB",
+      "vmalloc_total": "34359738367kB",
+      "vmalloc_used": "11944kB",
+      "vmalloc_chunk": "0kB",
+      "hugepage_size": "2048kB",
+      "hugetlb": "0kB"
+    },
+    "network": {
+      "interfaces": {
+        "lo": {
+          "mtu": "65536",
+          "flags": [
+            "LOOPBACK",
+            "UP",
+            "LOWER_UP"
+          ],
+          "encapsulation": "Loopback",
+          "addresses": {
+            "127.0.0.1": {
+              "family": "inet",
+              "prefixlen": "8",
+              "netmask": "255.0.0.0",
+              "scope": "Node"
+            },
+            "::1": {
+              "family": "inet6",
+              "prefixlen": "128",
+              "scope": "Node",
+              "tags": [
+                "noprefixroute"
+              ]
+            }
+          },
+          "state": "unknown"
+        },
+        "enX0": {
+          "type": "enX",
+          "number": "0",
+          "mtu": "9001",
+          "flags": [
+            "BROADCAST",
+            "MULTICAST",
+            "UP",
+            "LOWER_UP"
+          ],
+          "encapsulation": "Ethernet",
+          "addresses": {
+            "0A:F9:B8:44:CD:39": {
+              "family": "lladdr"
+            },
+            "172.31.14.142": {
+              "family": "inet",
+              "prefixlen": "20",
+              "netmask": "255.255.240.0",
+              "broadcast": "172.31.15.255",
+              "scope": "Global"
+            },
+            "fe80::8f9:b8ff:fe44:cd39": {
+              "family": "inet6",
+              "prefixlen": "64",
+              "scope": "Link",
+              "tags": [
+                "proto",
+                "kernel_ll"
+              ]
+            }
+          },
+          "state": "up",
+          "arp": {
+            "172.31.0.1": "0a:b9:0b:40:ca:69"
+          },
+          "routes": [
+            {
+              "destination": "default",
+              "family": "inet",
+              "via": "172.31.0.1",
+              "metric": "512",
+              "proto": "dhcp",
+              "src": "172.31.14.142"
+            },
+            {
+              "destination": "172.31.0.0/20",
+              "family": "inet",
+              "scope": "link",
+              "metric": "512",
+              "proto": "kernel",
+              "src": "172.31.14.142"
+            },
+            {
+              "destination": "172.31.0.1",
+              "family": "inet",
+              "scope": "link",
+              "metric": "512",
+              "proto": "dhcp",
+              "src": "172.31.14.142"
+            },
+            {
+              "destination": "172.31.0.2",
+              "family": "inet",
+              "scope": "link",
+              "metric": "512",
+              "proto": "dhcp",
+              "src": "172.31.14.142"
+            },
+            {
+              "destination": "fe80::/64",
+              "family": "inet6",
+              "metric": "256",
+              "proto": "kernel"
+            }
+          ],
+          "ring_params": {
+
+          },
+          "channel_params": {
+
+          },
+          "coalesce_params": {
+
+          },
+          "offload_params": {
+            "rx-checksumming": "on",
+            "tx-checksumming": "on",
+            "tx-checksum-ipv4": "on",
+            "tx-checksum-ip-generic": "off",
+            "tx-checksum-ipv6": "on",
+            "tx-checksum-fcoe-crc": "off",
+            "tx-checksum-sctp": "off",
+            "scatter-gather": "on",
+            "tx-scatter-gather": "on",
+            "tx-scatter-gather-fraglist": "off",
+            "tcp-segmentation-offload": "on",
+            "tx-tcp-segmentation": "on",
+            "tx-tcp-ecn-segmentation": "off",
+            "tx-tcp-mangleid-segmentation": "off",
+            "tx-tcp6-segmentation": "on",
+            "generic-segmentation-offload": "on",
+            "generic-receive-offload": "on",
+            "large-receive-offload": "off",
+            "rx-vlan-offload": "off",
+            "tx-vlan-offload": "off",
+            "ntuple-filters": "off",
+            "receive-hashing": "off",
+            "highdma": "off",
+            "rx-vlan-filter": "off",
+            "vlan-challenged": "off",
+            "tx-lockless": "off",
+            "netns-local": "off",
+            "tx-gso-robust": "on",
+            "tx-fcoe-segmentation": "off",
+            "tx-gre-segmentation": "off",
+            "tx-gre-csum-segmentation": "off",
+            "tx-ipxip4-segmentation": "off",
+            "tx-ipxip6-segmentation": "off",
+            "tx-udp_tnl-segmentation": "off",
+            "tx-udp_tnl-csum-segmentation": "off",
+            "tx-gso-partial": "off",
+            "tx-tunnel-remcsum-segmentation": "off",
+            "tx-sctp-segmentation": "off",
+            "tx-esp-segmentation": "off",
+            "tx-udp-segmentation": "off",
+            "tx-gso-list": "off",
+            "fcoe-mtu": "off",
+            "tx-nocache-copy": "off",
+            "loopback": "off",
+            "rx-fcs": "off",
+            "rx-all": "off",
+            "tx-vlan-stag-hw-insert": "off",
+            "rx-vlan-stag-hw-parse": "off",
+            "rx-vlan-stag-filter": "off",
+            "l2-fwd-offload": "off",
+            "hw-tc-offload": "off",
+            "esp-hw-offload": "off",
+            "esp-tx-csum-hw-offload": "off",
+            "rx-udp_tunnel-port-offload": "off",
+            "tls-hw-tx-offload": "off",
+            "tls-hw-rx-offload": "off",
+            "rx-gro-hw": "off",
+            "tls-hw-record": "off",
+            "rx-gro-list": "off",
+            "macsec-hw-offload": "off",
+            "rx-udp-gro-forwarding": "off",
+            "hsr-tag-ins-offload": "off",
+            "hsr-tag-rm-offload": "off",
+            "hsr-fwd-offload": "off",
+            "hsr-dup-offload": "off"
+          },
+          "driver_info": {
+            "driver": "vif",
+            "version": "6.1.166-197.305.amzn2023.x86_64",
+            "firmware-version": "",
+            "expansion-rom-version": "",
+            "bus-info": "vif-0",
+            "supports-statistics": "yes",
+            "supports-test": "no",
+            "supports-eeprom-access": "no",
+            "supports-register-dump": "no",
+            "supports-priv-flags": "no"
+          },
+          "pause_params": {
+
+          }
+        }
+      },
+      "default_interface": "enX0",
+      "default_gateway": "172.31.0.1"
+    },
+    "counters": {
+      "network": {
+        "interfaces": {
+          "lo": {
+            "tx": {
+              "queuelen": "1000",
+              "bytes": "1020",
+              "packets": "12",
+              "errors": "0",
+              "drop": "0",
+              "carrier": "0",
+              "collisions": "0"
+            },
+            "rx": {
+              "bytes": "1020",
+              "packets": "12",
+              "errors": "0",
+              "drop": "0",
+              "overrun": "0"
+            }
+          },
+          "enX0": {
+            "tx": {
+              "queuelen": "1000",
+              "bytes": "724807",
+              "packets": "5466",
+              "errors": "0",
+              "drop": "0",
+              "carrier": "0",
+              "collisions": "0"
+            },
+            "rx": {
+              "bytes": "2070881",
+              "packets": "7422",
+              "errors": "0",
+              "drop": "0",
+              "overrun": "0"
+            }
+          }
+        }
+      }
+    },
+    "IPAddress": "172.31.0.1",
+    "ipaddress": "172.31.14.142",
+    "macaddress": "0A:F9:B8:44:CD:39",
+    "ip6address": "fe80::8f9:b8ff:fe44:cd39",
+    "lsb": {
+
+    },
+    "os": "linux",
+    "os_version": "6.1.166-197.305.amzn2023.x86_64",
+    "platform": "amazon",
+    "platform_version": "2023",
+    "platform_family": "amazon",
+    "uptime_seconds": 3277,
+    "uptime": "54 minutes 37 seconds",
+    "idletime_seconds": 3251,
+    "idletime": "54 minutes 11 seconds",
+    "dmi": {
+
+    },
+    "cpu": {
+      "numa_node_cpus": {
+        "0": [
+          0
+        ]
+      },
+      "vulnerability": {
+        "gather_data_sampling": "Not affected",
+        "indirect_target_selection": "Mitigation; Aligned branch/return thunks",
+        "itlb_multihit": "KVM: Mitigation: VMX unsupported",
+        "l1tf": "Mitigation; PTE Inversion",
+        "mds": "Vulnerable: Clear CPU buffers attempted, no microcode; SMT Host state unknown",
+        "meltdown": "Mitigation; PTI",
+        "mmio_stale_data": "Vulnerable: Clear CPU buffers attempted, no microcode; SMT Host state unknown",
+        "reg_file_data_sampling": "Not affected",
+        "retbleed": "Not affected",
+        "spec_rstack_overflow": "Not affected",
+        "spec_store_bypass": "Vulnerable",
+        "spectre_v1": "Mitigation; usercopy/swapgs barriers and __user pointer sanitization",
+        "spectre_v2": "Mitigation; Retpolines; STIBP disabled; RSB filling; PBRSB-eIBRS Not affected; BHI Retpoline",
+        "srbds": "Not affected",
+        "tsa": "Not affected",
+        "tsx_async_abort": "Not affected",
+        "vmscape": "Not affected"
+      },
+      "architecture": "x86_64",
+      "cpu_opmodes": [
+        "32-bit",
+        "64-bit"
+      ],
+      "address_sizes": [
+        "46 bits physical",
+        "48 bits virtual"
+      ],
+      "byte_order": "little endian",
+      "cpus": 1,
+      "cpus_online": 0,
+      "vendor_id": "GenuineIntel",
+      "bios_vendor_id": "Intel",
+      "model_name": "Intel(R) Xeon(R) CPU E5-2686 v4 @ 2.30GHz",
+      "family": "6",
+      "model": "79",
+      "threads_per_core": 1,
+      "cores_per_socket": 1,
+      "sockets": 1,
+      "stepping": "1",
+      "bogomips": "4599.99",
+      "flags": [
+        "abm",
+        "aes",
+        "apic",
+        "avx",
+        "avx2",
+        "bmi1",
+        "bmi2",
+        "clflush",
+        "cmov",
+        "constant_tsc",
+        "cpuid",
+        "cx16",
+        "cx8",
+        "de",
+        "erms",
+        "f16c",
+        "fma",
+        "fpu",
+        "fsgsbase",
+        "fxsr",
+        "ht",
+        "hypervisor",
+        "invpcid",
+        "invpcid_single",
+        "lahf_lm",
+        "lm",
+        "mca",
+        "mce",
+        "mmx",
+        "movbe",
+        "msr",
+        "mtrr",
+        "nopl",
+        "nx",
+        "pae",
+        "pat",
+        "pcid",
+        "pclmulqdq",
+        "pge",
+        "pni",
+        "popcnt",
+        "pse",
+        "pse36",
+        "pti",
+        "rdrand",
+        "rdtscp",
+        "rep_good",
+        "sep",
+        "smep",
+        "sse",
+        "sse2",
+        "sse4_1",
+        "sse4_2",
+        "ssse3",
+        "syscall",
+        "tsc",
+        "tsc_deadline_timer",
+        "tsc_known_freq",
+        "vme",
+        "x2apic",
+        "xsave",
+        "xsaveopt",
+        "xtopology"
+      ],
+      "hypervisor_vendor": "Xen",
+      "virtualization_type": "full",
+      "l1d_cache": "32 KiB (1 instance)",
+      "l1i_cache": "32 KiB (1 instance)",
+      "l2_cache": "256 KiB (1 instance)",
+      "l3_cache": "45 MiB (1 instance)",
+      "numa_nodes": 1,
+      "0": {
+        "vendor_id": "GenuineIntel",
+        "family": "6",
+        "model": "79",
+        "model_name": "Intel(R) Xeon(R) CPU E5-2686 v4 @ 2.30GHz",
+        "stepping": "1",
+        "bogomips": "4599.99",
+        "cache_size": "46080 KB",
+        "physical_id": "0",
+        "core_id": "0",
+        "cores": "1",
+        "flags": [
+          "abm",
+          "aes",
+          "apic",
+          "avx",
+          "avx2",
+          "bmi1",
+          "bmi2",
+          "clflush",
+          "cmov",
+          "constant_tsc",
+          "cpuid",
+          "cx16",
+          "cx8",
+          "de",
+          "erms",
+          "f16c",
+          "fma",
+          "fpu",
+          "fsgsbase",
+          "fxsr",
+          "ht",
+          "hypervisor",
+          "invpcid",
+          "invpcid_single",
+          "lahf_lm",
+          "lm",
+          "mca",
+          "mce",
+          "mmx",
+          "movbe",
+          "msr",
+          "mtrr",
+          "nopl",
+          "nx",
+          "pae",
+          "pat",
+          "pcid",
+          "pclmulqdq",
+          "pge",
+          "pni",
+          "popcnt",
+          "pse",
+          "pse36",
+          "pti",
+          "rdrand",
+          "rdtscp",
+          "rep_good",
+          "sep",
+          "smep",
+          "sse",
+          "sse2",
+          "sse4_1",
+          "sse4_2",
+          "ssse3",
+          "syscall",
+          "tsc",
+          "tsc_deadline_timer",
+          "tsc_known_freq",
+          "vme",
+          "x2apic",
+          "xsave",
+          "xsaveopt",
+          "xtopology"
+        ]
+      },
+      "total": 1,
+      "real": 1,
+      "cores": 1
+    },
+    "virtualization": {
+      "systems": {
+        "xen": "guest"
+      },
+      "system": "xen",
+      "role": "guest"
+    },
+    "languages": {
+      "c": {
+        "glibc": {
+          "version": "2.34",
+          "description": "ldd (GNU libc) 2.34"
+        }
+      },
+      "perl": {
+        "version": "5.32.1",
+        "archname": "x86_64-linux-thread-multi"
+      },
+      "ruby": {
+        "platform": "x86_64-linux",
+        "version": "3.1.7",
+        "release_date": "2025-03-26",
+        "target": "x86_64-pc-linux-gnu",
+        "target_cpu": "x86_64",
+        "target_vendor": "pc",
+        "target_os": "linux",
+        "host": "x86_64-pc-linux-gnu",
+        "host_cpu": "x86_64",
+        "host_os": "linux",
+        "host_vendor": "pc",
+        "bin_dir": "/opt/chef-workstation/embedded/bin",
+        "ruby_bin": "/opt/chef-workstation/embedded/bin/ruby",
+        "gem_bin": "/opt/chef-workstation/embedded/bin/gem",
+        "gems_dir": "/opt/chef-workstation/embedded/lib/ruby/gems/3.1.0"
+      }
+    },
+    "chef_packages": {
+      "chef": {
+        "version": "18.10.17",
+        "chef_root": "/opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/chef-18.10.17/lib",
+        "chef_effortless": null
+      },
+      "ohai": {
+        "version": "18.2.8",
+        "ohai_root": "/opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/ohai-18.2.8/lib/ohai"
+      }
+    },
+    "ec2": {
+      "ami_id": "ami-048f4445314bcaa09",
+      "ami_launch_index": "0",
+      "ami_manifest_path": "(unknown)",
+      "block_device_mapping_ami": "xvda",
+      "block_device_mapping_root": "/dev/xvda",
+      "events_maintenance_history": "[]",
+      "events_maintenance_scheduled": "[]",
+      "hostname": "ip-172-31-14-142.ap-south-1.compute.internal",
+      "identity_credentials_ec2_info": "{\n  \"Code\" : \"Success\",\n  \"LastUpdated\" : \"2026-04-13T07:10:16Z\",\n  \"AccountId\" : \"121805729053\"\n}",
+      "instance_action": "none",
+      "instance_id": "i-075197e8c9592f6f5",
+      "instance_life_cycle": "on-demand",
+      "instance_type": "t2.micro",
+      "local_hostname": "ip-172-31-14-142.ap-south-1.compute.internal",
+      "local_ipv4": "172.31.14.142",
+      "mac": "0a:f9:b8:44:cd:39",
+      "managed_ssh_keys_active_keys_ec2_user": "#Timestamp=1776063801\n#Instance=i-075197e8c9592f6f5\n#Caller=arn:aws:iam::121805729053:root\n#Request=70ddfad1-fa97-4f5d-8ba3-ca1dfa3aab44\nssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGtC2fnTnVgoDo2j8Xj1rBzW6wsLIp23cER4vjXOFQpY\nAKTH5P8rBZ6TMaS2ZtyrSkMHOo0qBi5Sn26g+nqW1QAzEKn5aer4BRDrehFqPuFDPyS5GtxRLGXydi9CCgckWVKghE7dAUYl8/bm5euENDJSWVKPqcoKcJOfKS4T76AIkH3//slJhAKGPtm3gvmjUrhcETEQwLvFjQ0aLedGrfGaSyCqqn8NxbYCbokCFP8ML13u05S6dB2eJyjSMN4G942BkbL57tbPopMGHOJ2LVS1U4VOYrnxhnjoGAtQP2t/OvT3Bvc9svqwU4ku5Pt9TSmdLYI8r+PyRKaMS+BmQ2JlnOjXEL6tuzkBsxtYWZrdMG7WUx420GIywziu2XKkQA==\n\n",
+      "managed_ssh_keys_signer_cert": "-----BEGIN CERTIFICATE-----\nMIIF+TCCBOGgAwIBAgIQDfo3L4jGDVw7HgOzu9I6czANBgkqhkiG9w0BAQsFADA8\nMQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRwwGgYDVQQDExNBbWF6b24g\nUlNBIDIwNDggTTA0MB4XDTI1MTExMDAwMDAwMFoXDTI2MTAwMTIzNTk1OVowNjE0\nMDIGA1UEAxMrbWFuYWdlZC1zc2gtc2lnbmVyLmFwLXNvdXRoLTEuYW1hem9uYXdz\nLmNvbTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBANV0dniYmR8hDRkf\n5lG9wSpzx2sN5zCto/yVp20ecVg7GstaEnTo1XaM0nPX6cKgrGOKW5fECDTqGbyn\nhjIF/CzfamH4mSmmmG5vfuwKYVLeguqJbApR4+QVpGzB9fSexByRktLjjSfXwgTY\n9ydCrhyO8Xb8BuFT32IlNjMT2/nPL52a2JV9JPt3Y2h9Ytoyo8OjPdz21Q3ItUJl\nhrZpMnB/gwP6xYtxwgM7VFrmMgzBEFjkEUr3tzkGm2a11Nk51QzOOEQQyKeppnX1\n8GABZdt81/iwODU5Fol6Na6gy/v+RsCLPsj4VpWbaeKxoOEQga1O3ScXN/VBlRma\nJE69cxECAwEAAaOCAvswggL3MB8GA1UdIwQYMBaAFB9SkmFWglR/gWbYHT0KqjJc\nh90IMB0GA1UdDgQWBBQwmE7hffFTBrZL6I2c5iVleOn5mjA2BgNVHREELzAtgitt\nYW5hZ2VkLXNzaC1zaWduZXIuYXAtc291dGgtMS5hbWF6b25hd3MuY29tMBMGA1Ud\nIAQMMAowCAYGZ4EMAQIBMA4GA1UdDwEB/wQEAwIFoDATBgNVHSUEDDAKBggrBgEF\nBQcDATA7BgNVHR8ENDAyMDCgLqAshipodHRwOi8vY3JsLnIybTA0LmFtYXpvbnRy\ndXN0LmNvbS9yMm0wNC5jcmwwdQYIKwYBBQUHAQEEaTBnMC0GCCsGAQUFBzABhiFo\ndHRwOi8vb2NzcC5yMm0wNC5hbWF6b250cnVzdC5jb20wNgYIKwYBBQUHMAKGKmh0\ndHA6Ly9jcnQucjJtMDQuYW1hem9udHJ1c3QuY29tL3IybTA0LmNlcjAMBgNVHRMB\nAf8EAjAAMIIBfwYKKwYBBAHWeQIEAgSCAW8EggFrAWkAdwDYCVU7lE96/8gWGW+U\nT4WrsPj8XodVJg8V0S5yu0VLFAAAAZpwE/Z7AAAEAwBIMEYCIQC5uHykdXHst2yA\nnpM1a44qarE4IPaQ44yxFKowGGpj4wIhAM+x7T6u64aoftQneoJZZsOEDg/GOBcY\nm8yNYrB1pUVbAHYAwjF+V0UZo0XufzjespBB68fCIVoiv3/Vta12mtkOUs0AAAGa\ncBP2ewAABAMARzBFAiEA6v1IX9QdeoIkIAMotWK9vb7wdujsIQUSaoPHHAqCz40C\nIEO6JdyvWJ/XlcLMn5RubMs9xPCcGvXwyjNbHraKpSHqAHYAlE5Dh/rswe+B8xkk\nJqgYZQHH0184AgE/cmd9VTcuGdgAAAGacBP2nAAABAMARzBFAiAbNjTX32uMuZGU\nDWU4PlWEsFSRIOLVMMPlZzvgl5xX+gIhAI9ysuRQ42Al8YnejBTvUazD/qk1j2C3\n+ldnhz5Kr/tpMA0GCSqGSIb3DQEBCwUAA4IBAQAHhdey1DOkdHczhktNePv3ZWCv\nH2Q6majg2KUDyDnT4DYwRepglez6YIabIbzaPBCzTX23ruLMWuK+/cUydFupzlMc\nC78Xg9aUWo050RgwmFow687vrExA+dlw27IDeYYfJRcvyRPVtHIruawmHYwRN6/B\nijzquVMabGeJ+cTmPz1PIz0hHlqpLvPvMeaVWPlB4ap160FNcnFe2bdxoCQZIm3s\nCzkeAxQtH2Urc9NKNsZSTGOs4ekQulhVfABOWqj+d5XY9PIAUxUYe6hW+RF2p2Sb\nTrXvhaMrdwT7Fg34XaCq7XEC31xET1uFqOLispLMvf/+KuJw3z3hV3eqiXGx\n-----END CERTIFICATE-----\n-----BEGIN CERTIFICATE-----\nMIIEXjCCA0agAwIBAgITB3MSTyqVLj7Rili9uF0bwM5fJzANBgkqhkiG9w0BAQsF\nADA5MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6\nb24gUm9vdCBDQSAxMB4XDTIyMDgyMzIyMjYzNVoXDTMwMDgyMzIyMjYzNVowPDEL\nMAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEcMBoGA1UEAxMTQW1hem9uIFJT\nQSAyMDQ4IE0wNDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAM3pVR6A\nlQOp4xe776FdePXyejgA38mYx1ou9/jrpV6Sfn+/oqBKgwhY6ePsQHHQayWBJdBn\nv4Wz363qRI4XUh9swBFJ11TnZ3LqOMvHmWq2+loA0QPtOfXdJ2fHBLrBrngtJ/GB\n0p5olAVYrSZgvQGP16Rf8ddtNyxEEhYm3HuhmNi+vSeAq1tLYJPAvRCXonTpWdSD\nxY6hvdmxlqTYi82AtBXSfpGQ58HHM0hw0C6aQakghrwWi5fGslLOqzpimNMIsT7c\nqa0GJx6JfKqJqmQQNplO2h8n9ZsFJgBowof01ppdoLAWg6caMOM0om/VILKaa30F\n9W/r8Qjah7ltGVkCAwEAAaOCAVowggFWMBIGA1UdEwEB/wQIMAYBAf8CAQAwDgYD\nVR0PAQH/BAQDAgGGMB0GA1UdJQQWMBQGCCsGAQUFBwMBBggrBgEFBQcDAjAdBgNV\nHQ4EFgQUH1KSYVaCVH+BZtgdPQqqMlyH3QgwHwYDVR0jBBgwFoAUhBjMhTTsvAyU\nlC4IWZzHshBOCggwewYIKwYBBQUHAQEEbzBtMC8GCCsGAQUFBzABhiNodHRwOi8v\nb2NzcC5yb290Y2ExLmFtYXpvbnRydXN0LmNvbTA6BggrBgEFBQcwAoYuaHR0cDov\nL2NydC5yb290Y2ExLmFtYXpvbnRydXN0LmNvbS9yb290Y2ExLmNlcjA/BgNVHR8E\nODA2MDSgMqAwhi5odHRwOi8vY3JsLnJvb3RjYTEuYW1hem9udHJ1c3QuY29tL3Jv\nb3RjYTEuY3JsMBMGA1UdIAQMMAowCAYGZ4EMAQIBMA0GCSqGSIb3DQEBCwUAA4IB\nAQA+1O5UsAaNuW3lHzJtpNGwBnZd9QEYFtxpiAnIaV4qApnGS9OCw5ZPwie7YSlD\nZF5yyFPsFhUC2Q9uJHY/CRV1b5hIiGH0+6+w5PgKiY1MWuWT8VAaJjFxvuhM7a/e\nfN2TIw1Wd6WCl6YRisunjQOrSP+unqC8A540JNyZ1JOE3jVqat3OZBGgMvihdj2w\nY23EpwesrKiQzkHzmvSH67PVW4ycbPy08HVZnBxZ5NrlGG9bwXR3fNTaz+c+Ej6c\n5AnwI3qkOFgSkg3Y75cdFz6pO/olK+e3AqygAcv0WjzmkDPuBjssuZjCHMC56oH3\nGJkV29Di2j5prHJbwZjG1inU\n-----END CERTIFICATE-----\n-----BEGIN CERTIFICATE-----\nMIIEkjCCA3qgAwIBAgITBn+USionzfP6wq4rAfkI7rnExjANBgkqhkiG9w0BAQsF\nADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj\nb3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x\nOzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1\ndGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL\nMAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv\nb3QgQ0EgMTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALJ4gHHKeNXj\nca9HgFB0fW7Y14h29Jlo91ghYPl0hAEvrAIthtOgQ3pOsqTQNroBvo3bSMgHFzZM\n9O6II8c+6zf1tRn4SWiw3te5djgdYZ6k/oI2peVKVuRF4fn9tBb6dNqcmzU5L/qw\nIFAGbHrQgLKm+a/sRxmPUDgH3KKHOVj4utWp+UhnMJbulHheb4mjUcAwhmahRWa6\nVOujw5H5SNz/0egwLX0tdHA114gk957EWW67c4cX8jJGKLhD+rcdqsq08p8kDi1L\n93FcXmn/6pUCyziKrlA4b9v7LWIbxcceVOF34GfID5yHI9Y/QCB/IIDEgEw+OyQm\njgSubJrIqg0CAwEAAaOCATEwggEtMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/\nBAQDAgGGMB0GA1UdDgQWBBSEGMyFNOy8DJSULghZnMeyEE4KCDAfBgNVHSMEGDAW\ngBScXwDfqgHXMCs4iKK4bUqc8hGRgzB4BggrBgEFBQcBAQRsMGowLgYIKwYBBQUH\nMAGGImh0dHA6Ly9vY3NwLnJvb3RnMi5hbWF6b250cnVzdC5jb20wOAYIKwYBBQUH\nMAKGLGh0dHA6Ly9jcnQucm9vdGcyLmFtYXpvbnRydXN0LmNvbS9yb290ZzIuY2Vy\nMD0GA1UdHwQ2MDQwMqAwoC6GLGh0dHA6Ly9jcmwucm9vdGcyLmFtYXpvbnRydXN0\nLmNvbS9yb290ZzIuY3JsMBEGA1UdIAQKMAgwBgYEVR0gADANBgkqhkiG9w0BAQsF\nAAOCAQEAYjdCXLwQtT6LLOkMm2xF4gcAevnFWAu5CIw+7bMlPLVvUOTNNWqnkzSW\nMiGpSESrnO09tKpzbeR/FoCJbM8oAxiDR3mjEH4wW6w7sGDgd9QIpuEdfF7Au/ma\neyKdpwAJfqxGF4PcnCZXmTA5YpaP7dreqsXMGz7KQ2hsVxa81Q4gLv7/wmpdLqBK\nbRRYh5TmOTFffHPLkIhqhBGWJ6bt2YFGpn6jcgAKUj6DiAdjd4lpFw85hdKrCEVN\n0FE6/V1dN2RMfjCyVSRCnTawXZwXgWHxyvkQAiSr6w10kY17RSlQOYiypok1JR4U\nakcjMS9cmvqtmg5iUaQqqcT5NJ0hGA==\n-----END CERTIFICATE-----\n",
+      "managed_ssh_keys_signer_ocsp_06B25927C42A721631C1EFD9431E648FA62E1E39": "MIIGFAoBAKCCBg0wggYJBgkrBgEFBQcwAQEEggX6MIIF9jCB4aFWMFQxCzAJBgNVBAYTAlVTMQ8wDQYDVQQKDAZBbWF6b24xNDAyBgNVBAMMK1N0YXJmaWVsZCBTZXJ2aWNlcyBHMiBSb290IENBIFN0YXR1cyBTaWduZXIYDzIwMjYwNDEyMTk1MDMzWjB2MHQwTDAJBgUrDgMCGgUABBSIfaREXmfqfJR3TkMYnD7O5MhzEgQUnF8A36oB1zArOIiiuG1KnPIRkYMCEwZ/lEoqJ83z+sKuKwH5CO65xMaAABgPMjAyNjA0MTIxOTUwMzNaoBEYDzIwMjYwNDE5MTg1MDMzWjANBgkqhkiG9w0BAQsFAAOCAQEAKlABUpe5xICxZAQHC7bLAlls9DbWYwrXI4jPTyL6sxaXgujZK9I7SoFldV/+Ke00xvSHP6GXQaAH59w+Oy1d1fD/alz/Uyr8Tpc3ZpGhUk2e2dGkekCyfv/WRVbllD2P7bcM+ZJDgEocl3st5vyBgS5SyySn4L/hlQWkxJPEDhDTWKJvaln3q1KE6U6VGcXDie6wF1N4QPeWaU7u+Ywi86AJUhf/EEQeQLj/sZ0JyqrPrfXxSyl7WlZMLtISpN+KfAVST5zbAV6OMdp188fY/EmhkwQYf0/A/l18L44EMWqQ4rcMARKF7EcNNmkuRFt20N5PBD/EwkfxbOlKO5d6uaCCA/owggP2MIID8jCCAtqgAwIBAgITB+AmMsa9NHeFTxcOK26LyUbntTANBgkqhkiG9w0BAQsFADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNjb3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4xOzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1dGhvcml0eSAtIEcyMB4XDTI1MDkxNzIxNDMxNFoXDTI3MDkxNTAwMDAwMFowVDELMAkGA1UEBhMCVVMxDzANBgNVBAoMBkFtYXpvbjE0MDIGA1UEAwwrU3RhcmZpZWxkIFNlcnZpY2VzIEcyIFJvb3QgQ0EgU3RhdHVzIFNpZ25lcjCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAN7tehxTTEM3lH4JaLbi3EyHM8Uebyxo5+C92Xlc6UkiJlJTf7rTA7Q1FN8wXgqVV09lpY3tuMr4ZguEkS4iY4fGi9Idg3/76JsSRfnzCKKN9VF54rVWesljYXFjTS4MXyieIoDKC/oGlM9kLPBRvoRqcrjpzrTG97NpdMTyw6dO8etp3LajuFx9MIUT3MzsdpmvGq+/ZTU8rWOaQfzY5atn8NyiND1p9Ii0QIbj9WetPXfkb7dvnuZMbqyQaeScVOsKbOg2GKnHdhM2J+P8yuRANbkiz4fPAlVU2R+sworLjiYl/nV3GWbcd2pmLAzj2KTvuCpQYD175Ahbl60zcFMCAwEAAaN4MHYwDgYDVR0PAQH/BAQDAgeAMB8GA1UdIwQYMBaAFJxfAN+qAdcwKziIorhtSpzyEZGDMBMGA1UdJQQMMAoGCCsGAQUFBwMJMA8GCSsGAQUFBzABBQQCBQAwHQYDVR0OBBYEFF93DF/LW6hN6PbvIavsktBho+doMA0GCSqGSIb3DQEBCwUAA4IBAQCb19qIS5VvlZVi9I4ucgyMZSx3+hGkGrC6KLfTmLBI0ifu2Dba6e1bdw0U9tk3EGHLiJ4JVIY1PTbiMZozzwsC+Fb/oiOrNjT3InJqSqJ+vjwV7KeTAC5ogGpwlJACcwhRaycim/aTuMm4wcNO7Ceo6wa7IzAouaSljZ5BUGSDGLe1PCLErv5AN7uGTKih6PUPKPxpt4RXM9KX2Gfhmqk5zj8m4aOaJev/hO+HUavldVZ+dFG8r/9cPlbxowQJFr5zEOzcRO9B7TwRLJk9PuzZBYAWs8FEvIYqiFKin94gB5w+jkAy5O2FKRuOUQ76cm+prO08na+cnMacXnnGDaZC",
+      "managed_ssh_keys_signer_ocsp_9E6D488BB1A128CCA19230E3D0C5E00DDCCCCA06": "MIIB0woBAKCCAcwwggHIBgkrBgEFBQcwAQEEggG5MIIBtTCBnqIWBBQfUpJhVoJUf4Fm2B09CqoyXIfdCBgPMjAyNjA0MTIyMDQ0MjhaMHMwcTBJMAkGBSsOAwIaBQAEFOKG4W+mYUPDmE5win3XwmbkHcJCBBQfUpJhVoJUf4Fm2B09CqoyXIfdCAIQDfo3L4jGDVw7HgOzu9I6c4AAGA8yMDI2MDQxMjIwMjcwMFqgERgPMjAyNjA0MTkxOTI3MDBaMA0GCSqGSIb3DQEBCwUAA4IBAQCYU2JCqxUOs1dAS6f0g9BHy6IKI+RR7WXt9SdYFFBoWRL26pqYEPKw7rMj7AJoXEKg3CkGYDdyxaHEbsu87uf4HdypfEUymQ2eVPRL8orfPRDx1YA44OzjT59JPVsZS1DLJvoO2gLAhrC38XBkmXoHvccW2X6lIURBJC+iGQAMW+ku3O04mgWmle/0l2LfDsnVSCWXBy7nNazG1AUVeII27yWfzj466nkcSDJNCrkPbT9kiBm+SIZKmlo9hQJ6QEs3uJ8sbJk04qob5X0dTPO6RPDKps6L3+PeAYgkwRc/jCi2jGlSi9xg0fRIuqsqTVf7KW5c80ccrQz3mF3KllBG",
+      "managed_ssh_keys_signer_ocsp_E7B8B5A6743CE1B2F17B041DE59558A41472D70C": "MIIFmgoBAKCCBZMwggWPBgkrBgEFBQcwAQEEggWAMIIFfDCB1KFJMEcxCzAJBgNVBAYTAlVTMQ8wDQYDVQQKDAZBbWF6b24xJzAlBgNVBAMMHkFtYXpvbiBSb290IENBIDEgU3RhdHVzIFNpZ25lchgPMjAyNjA0MTIyMDI4MjFaMHYwdDBMMAkGBSsOAwIaBQAEFE9Zo5RTz7lVnn9r2MVNpT2mQrcUBBSEGMyFNOy8DJSULghZnMeyEE4KCAITB3MSTyqVLj7Rili9uF0bwM5fJ4AAGA8yMDI2MDQxMjIwMjgyMVqgERgPMjAyNjA0MTkxOTI4MjFaMA0GCSqGSIb3DQEBCwUAA4IBAQDfDsFonRKVzx2DNfkFeBfrktLmohqYYRPvD5PuIhYY5bNG4DHsPyJ+1mqkOYkVWJ2JNorNqcOWK0DB5Uv7MPEJZqu27oqW56AUd7dSl1kqbtNjdPEEkPX7YU9SKku2X2erbG/FFT4abasrTrj4Ns/kouQ/G9kUiUHxZ8T6FhAApp6/A64GR20DBt3oO0PIWsz/HsF5biEHDg2bg91TMMuEz57AbdfHKf1EptLlIxo608N+p9akFl/o2r/s8nOvgr5sn/WY8iEZkmCqayMrpW80PVAzeZSNZaStt90Xcj3kqPH60uu8DKpQNU85dm59ogNzf/sD7sjFQSSRx9Bj/JKEoIIDjTCCA4kwggOFMIICbaADAgECAhMH4CYyxrlBk/3Ys+F7irJFpsCOMA0GCSqGSIb3DQEBCwUAMDkxCzAJBgNVBAYTAlVTMQ8wDQYDVQQKEwZBbWF6b24xGTAXBgNVBAMTEEFtYXpvbiBSb290IENBIDEwHhcNMjUwOTE3MjE0MDUyWhcNMjcwOTE1MDAwMDAwWjBHMQswCQYDVQQGEwJVUzEPMA0GA1UECgwGQW1hem9uMScwJQYDVQQDDB5BbWF6b24gUm9vdCBDQSAxIFN0YXR1cyBTaWduZXIwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDfsD7KLabZHYZ0FiiSR49jDUUPzUa+tZUqUrNYHh20AlNIhHnz/rflvQwAnabssSMqeWMGK5Nzmpjo9MFkPkrPJ7/Owu1IdgdTTtxZIQiJeK2DXIE7dbRRVcZORYuLkKs98YKJtoct0Xydosg9Ltc2zZdUekRlpdKSqdr7PAUYl3LcOO7o07oO3xD8RCq5ONoC+sIWEmlW321AaxG8cd5wiAmdxZTEQz0ldDkbF1+QurCJ1nyBnT3bbbQIw0afeTfq19zGYkEqat1JoAOm5071rDb3CmyQGYbCCNQGBsJqEs7WEciSfH407U7SggC7x9H/oXzK/8gBqDtIz54lz2GDAgMBAAGjeDB2MA4GA1UdDwEB/wQEAwIHgDAfBgNVHSMEGDAWgBSEGMyFNOy8DJSULghZnMeyEE4KCDATBgNVHSUEDDAKBggrBgEFBQcDCTAPBgkrBgEFBQcwAQUEAgUAMB0GA1UdDgQWBBRtnYASuJwfRwXCH7n/ubcgXe5cgTANBgkqhkiG9w0BAQsFAAOCAQEARixmyMi/A3mNtu1yS3zLH4EEPRvTVFnmPDu/tWHHEG3xAql2xYfPrtqZ+75pekWravrUgDt6f4fgsy5ED75PZS+ex6xIzw0owdRn88o1F7QSKL/eBL10OjX3aVDn7V+3cQD8T93pptZzWX8wHMPdgfw9wsFvqKlcm+N/gIMUUIu9mMtNSlEFRaHVhX3wCxeHU2TkSJdOa40i0we0Lyc5dHCHhs44/EOc2dBdth/ylLDSzIJrLVtnyWaIjuTdnUeha17JEtQ0yYfpeOON+viKtfIMYBX7hW/tqV2TAs6N0tcNUy07RsSIg7uWiUHWpDOpRgmIwRHm7x+18MGD0OTcdA==",
+      "metrics_vhostmd": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
+      "network_interfaces_macs": {
+        "0a:f9:b8:44:cd:39": {
+          "device_number": "0",
+          "interface_id": "eni-020f874e0fbf343aa",
+          "ipv4-associations": {
+            "65.2.153.200": "172.31.14.142"
+          },
+          "local_hostname": "ip-172-31-14-142.ap-south-1.compute.internal",
+          "local_ipv4s": "172.31.14.142",
+          "mac": "0a:f9:b8:44:cd:39",
+          "owner_id": "121805729053",
+          "public_hostname": "ec2-65-2-153-200.ap-south-1.compute.amazonaws.com",
+          "public_ipv4s": "65.2.153.200",
+          "security_group_ids": "sg-004ac04af0323b8f1",
+          "security_groups": "launch-wizard-12",
+          "subnet_id": "subnet-05cb5f5c9c8753699",
+          "subnet_ipv4_cidr_block": "172.31.0.0/20",
+          "vpc_id": "vpc-069909be039af4d71",
+          "vpc_ipv4_cidr_block": "172.31.0.0/16",
+          "vpc_ipv4_cidr_blocks": "172.31.0.0/16"
+        }
+      },
+      "placement_availability_zone": "ap-south-1b",
+      "placement_availability_zone_id": "aps1-az3",
+      "placement_region": "ap-south-1",
+      "profile": "default-hvm",
+      "public_hostname": "ec2-65-2-153-200.ap-south-1.compute.amazonaws.com",
+      "public_ipv4": "65.2.153.200",
+      "public_keys_0_openssh_key": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDEsyQo5GzdqW/Ke0jngJAHfdBO7Wkblt03Ktuk4IZHJfulSXyLNQ/MuHy3Gmzybeoc6sHwx1nlfL2rhVbF0IJflANc4VMRqw85ALABXr/jHwFMB97g30vQ9Yt9s6QK1dLs2uPDugrCStj6uXntG5DPIoIUMyEJgWvDrsYQUo6x2VkTLKDGqs3Z/+AETfG0KDdi/5DMxp+lq0190Zm/64rCOpj+5TGVMubZmFQmpXpP94oG/DrMjIdxi2KL7oK1dk6CAGakWxJMChsfGJANwb8fpFAVia2CInMjjCZMSWahD+WIYqGISVK6+1tlX669H67ooM5LMCp3Nb3jWT+gIRS5 linux_key\n",
+      "reservation_id": "r-033b5a837392cbfbc",
+      "security_groups": [
+        "launch-wizard-12"
+      ],
+      "services_domain": "amazonaws.com",
+      "services_partition": "aws",
+      "userdata": "#!/bin/bash\nsudo su\nyum update -y\nyum install git -y\nyum install httpd -y\necho \"This is a lab for Configuration Management Tool - CHEF, By Akash Francis\" > /etc/www/html/index.html\nyum curl -L http://omnitruck.chef.io/install.sh | sudo bash -s -- -P chef-workstation\n",
+      "account_id": "121805729053",
+      "availability_zone": "ap-south-1b",
+      "region": "ap-south-1"
+    },
+    "hostname": "ip-172-31-14-142",
+    "machinename": "ip-172-31-14-142.ap-south-1.compute.internal",
+    "fqdn": "ip-172-31-14-142.ap-south-1.compute.internal",
+    "domain": "ap-south-1.compute.internal",
+    "cloud": {
+      "public_ipv4_addrs": [
+        "65.2.153.200"
+      ],
+      "local_ipv4_addrs": [
+        "172.31.14.142"
+      ],
+      "provider": "ec2",
+      "public_hostname": "ec2-65-2-153-200.ap-south-1.compute.amazonaws.com",
+      "local_hostname": "ip-172-31-14-142.ap-south-1.compute.internal",
+      "public_ipv4": "65.2.153.200",
+      "local_ipv4": "172.31.14.142"
+    },
+    "command": {
+      "ps": "ps -ef"
+    },
+    "filesystem": {
+      "by_device": {
+        "devtmpfs": {
+          "kb_size": "4096",
+          "kb_used": "0",
+          "kb_available": "4096",
+          "percent_used": "0%",
+          "total_inodes": "119536",
+          "inodes_used": "313",
+          "inodes_available": "119223",
+          "inodes_percent_used": "1%",
+          "fs_type": "devtmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "seclabel",
+            "size=4096k",
+            "nr_inodes=119536",
+            "mode=755"
+          ],
+          "mounts": [
+            "/dev"
+          ]
+        },
+        "tmpfs": {
+          "kb_size": "98440",
+          "kb_used": "0",
+          "kb_available": "98440",
+          "percent_used": "0%",
+          "total_inodes": "24610",
+          "inodes_used": "14",
+          "inodes_available": "24596",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "relatime",
+            "seclabel",
+            "size=98440k",
+            "nr_inodes=24610",
+            "mode=700",
+            "uid=1000",
+            "gid=1000"
+          ],
+          "mounts": [
+            "/dev/shm",
+            "/run",
+            "/tmp",
+            "/run/user/1000"
+          ]
+        },
+        "/dev/xvda1": {
+          "kb_size": "8310764",
+          "kb_used": "3075860",
+          "kb_available": "5234904",
+          "percent_used": "38%",
+          "total_inodes": "4188096",
+          "inodes_used": "116491",
+          "inodes_available": "4071605",
+          "inodes_percent_used": "3%",
+          "fs_type": "xfs",
+          "mount_options": [
+            "rw",
+            "noatime",
+            "seclabel",
+            "attr2",
+            "inode64",
+            "logbufs=8",
+            "logbsize=32k",
+            "sunit=1024",
+            "swidth=1024",
+            "noquota"
+          ],
+          "uuid": "baa34875-c37a-4f91-8aa1-a47746f590d9",
+          "label": "/",
+          "mounts": [
+            "/"
+          ]
+        },
+        "/dev/xvda128": {
+          "kb_size": "10202",
+          "kb_used": "1318",
+          "kb_available": "8884",
+          "percent_used": "13%",
+          "fs_type": "vfat",
+          "mount_options": [
+            "rw",
+            "noatime",
+            "fmask=0077",
+            "dmask=0077",
+            "codepage=437",
+            "iocharset=ascii",
+            "shortname=winnt",
+            "errors=remount-ro",
+            "x-systemd.automount"
+          ],
+          "uuid": "FE20-F7D6",
+          "mounts": [
+            "/boot/efi"
+          ]
+        },
+        "proc": {
+          "fs_type": "proc",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ],
+          "mounts": [
+            "/proc"
+          ]
+        },
+        "sysfs": {
+          "fs_type": "sysfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel"
+          ],
+          "mounts": [
+            "/sys"
+          ]
+        },
+        "securityfs": {
+          "fs_type": "securityfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ],
+          "mounts": [
+            "/sys/kernel/security"
+          ]
+        },
+        "devpts": {
+          "fs_type": "devpts",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "noexec",
+            "relatime",
+            "seclabel",
+            "gid=5",
+            "mode=620",
+            "ptmxmode=000"
+          ],
+          "mounts": [
+            "/dev/pts"
+          ]
+        },
+        "cgroup2": {
+          "fs_type": "cgroup2",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel",
+            "nsdelegate",
+            "memory_recursiveprot"
+          ],
+          "mounts": [
+            "/sys/fs/cgroup"
+          ]
+        },
+        "pstore": {
+          "fs_type": "pstore",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel"
+          ],
+          "mounts": [
+            "/sys/fs/pstore"
+          ]
+        },
+        "bpf": {
+          "fs_type": "bpf",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "mode=700"
+          ],
+          "mounts": [
+            "/sys/fs/bpf"
+          ]
+        },
+        "selinuxfs": {
+          "fs_type": "selinuxfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "noexec",
+            "relatime"
+          ],
+          "mounts": [
+            "/sys/fs/selinux"
+          ]
+        },
+        "systemd-1": {
+          "fs_type": "autofs",
+          "mount_options": [
+            "rw",
+            "relatime",
+            "fd=52",
+            "pgrp=1",
+            "timeout=0",
+            "minproto=5",
+            "maxproto=5",
+            "direct",
+            "pipe_ino=14349"
+          ],
+          "mounts": [
+            "/proc/sys/fs/binfmt_misc",
+            "/boot/efi"
+          ]
+        },
+        "mqueue": {
+          "fs_type": "mqueue",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel"
+          ],
+          "mounts": [
+            "/dev/mqueue"
+          ]
+        },
+        "hugetlbfs": {
+          "fs_type": "hugetlbfs",
+          "mount_options": [
+            "rw",
+            "relatime",
+            "seclabel",
+            "pagesize=2M"
+          ],
+          "mounts": [
+            "/dev/hugepages"
+          ]
+        },
+        "debugfs": {
+          "fs_type": "debugfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel"
+          ],
+          "mounts": [
+            "/sys/kernel/debug"
+          ]
+        },
+        "tracefs": {
+          "fs_type": "tracefs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel"
+          ],
+          "mounts": [
+            "/sys/kernel/tracing"
+          ]
+        },
+        "ramfs": {
+          "fs_type": "ramfs",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel",
+            "mode=700"
+          ],
+          "mounts": [
+            "/run/credentials/systemd-sysctl.service",
+            "/run/credentials/systemd-tmpfiles-setup-dev.service",
+            "/run/credentials/systemd-tmpfiles-setup.service"
+          ]
+        },
+        "configfs": {
+          "fs_type": "configfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ],
+          "mounts": [
+            "/sys/kernel/config"
+          ]
+        },
+        "fusectl": {
+          "fs_type": "fusectl",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ],
+          "mounts": [
+            "/sys/fs/fuse/connections"
+          ]
+        },
+        "sunrpc": {
+          "fs_type": "rpc_pipefs",
+          "mount_options": [
+            "rw",
+            "relatime"
+          ],
+          "mounts": [
+            "/var/lib/nfs/rpc_pipefs"
+          ]
+        },
+        "/dev/xvda": {
+          "mounts": [
+
+          ]
+        },
+        "/dev/xvda127": {
+          "mounts": [
+
+          ]
+        }
+      },
+      "by_mountpoint": {
+        "/dev": {
+          "kb_size": "4096",
+          "kb_used": "0",
+          "kb_available": "4096",
+          "percent_used": "0%",
+          "total_inodes": "119536",
+          "inodes_used": "313",
+          "inodes_available": "119223",
+          "inodes_percent_used": "1%",
+          "fs_type": "devtmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "seclabel",
+            "size=4096k",
+            "nr_inodes=119536",
+            "mode=755"
+          ],
+          "devices": [
+            "devtmpfs"
+          ]
+        },
+        "/dev/shm": {
+          "kb_size": "492204",
+          "kb_used": "0",
+          "kb_available": "492204",
+          "percent_used": "0%",
+          "total_inodes": "123051",
+          "inodes_used": "1",
+          "inodes_available": "123050",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "seclabel"
+          ],
+          "devices": [
+            "tmpfs"
+          ]
+        },
+        "/run": {
+          "kb_size": "196884",
+          "kb_used": "448",
+          "kb_available": "196436",
+          "percent_used": "1%",
+          "total_inodes": "819200",
+          "inodes_used": "516",
+          "inodes_available": "818684",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "seclabel",
+            "size=196884k",
+            "nr_inodes=819200",
+            "mode=755"
+          ],
+          "devices": [
+            "tmpfs"
+          ]
+        },
+        "/": {
+          "kb_size": "8310764",
+          "kb_used": "3075860",
+          "kb_available": "5234904",
+          "percent_used": "38%",
+          "total_inodes": "4188096",
+          "inodes_used": "116491",
+          "inodes_available": "4071605",
+          "inodes_percent_used": "3%",
+          "fs_type": "xfs",
+          "mount_options": [
+            "rw",
+            "noatime",
+            "seclabel",
+            "attr2",
+            "inode64",
+            "logbufs=8",
+            "logbsize=32k",
+            "sunit=1024",
+            "swidth=1024",
+            "noquota"
+          ],
+          "uuid": "baa34875-c37a-4f91-8aa1-a47746f590d9",
+          "label": "/",
+          "devices": [
+            "/dev/xvda1"
+          ]
+        },
+        "/tmp": {
+          "kb_size": "492208",
+          "kb_used": "0",
+          "kb_available": "492208",
+          "percent_used": "0%",
+          "total_inodes": "1048576",
+          "inodes_used": "15",
+          "inodes_available": "1048561",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "seclabel",
+            "size=492208k",
+            "nr_inodes=1048576"
+          ],
+          "devices": [
+            "tmpfs"
+          ]
+        },
+        "/boot/efi": {
+          "kb_size": "10202",
+          "kb_used": "1318",
+          "kb_available": "8884",
+          "percent_used": "13%",
+          "fs_type": "autofs",
+          "mount_options": [
+            "rw",
+            "relatime",
+            "fd=52",
+            "pgrp=1",
+            "timeout=0",
+            "minproto=5",
+            "maxproto=5",
+            "direct",
+            "pipe_ino=14349"
+          ],
+          "uuid": "FE20-F7D6",
+          "devices": [
+            "/dev/xvda128",
+            "systemd-1"
+          ]
+        },
+        "/run/user/1000": {
+          "kb_size": "98440",
+          "kb_used": "0",
+          "kb_available": "98440",
+          "percent_used": "0%",
+          "total_inodes": "24610",
+          "inodes_used": "14",
+          "inodes_available": "24596",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "relatime",
+            "seclabel",
+            "size=98440k",
+            "nr_inodes=24610",
+            "mode=700",
+            "uid=1000",
+            "gid=1000"
+          ],
+          "devices": [
+            "tmpfs"
+          ]
+        },
+        "/proc": {
+          "fs_type": "proc",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ],
+          "devices": [
+            "proc"
+          ]
+        },
+        "/sys": {
+          "fs_type": "sysfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel"
+          ],
+          "devices": [
+            "sysfs"
+          ]
+        },
+        "/sys/kernel/security": {
+          "fs_type": "securityfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ],
+          "devices": [
+            "securityfs"
+          ]
+        },
+        "/dev/pts": {
+          "fs_type": "devpts",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "noexec",
+            "relatime",
+            "seclabel",
+            "gid=5",
+            "mode=620",
+            "ptmxmode=000"
+          ],
+          "devices": [
+            "devpts"
+          ]
+        },
+        "/sys/fs/cgroup": {
+          "fs_type": "cgroup2",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel",
+            "nsdelegate",
+            "memory_recursiveprot"
+          ],
+          "devices": [
+            "cgroup2"
+          ]
+        },
+        "/sys/fs/pstore": {
+          "fs_type": "pstore",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel"
+          ],
+          "devices": [
+            "pstore"
+          ]
+        },
+        "/sys/fs/bpf": {
+          "fs_type": "bpf",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "mode=700"
+          ],
+          "devices": [
+            "bpf"
+          ]
+        },
+        "/sys/fs/selinux": {
+          "fs_type": "selinuxfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "noexec",
+            "relatime"
+          ],
+          "devices": [
+            "selinuxfs"
+          ]
+        },
+        "/proc/sys/fs/binfmt_misc": {
+          "fs_type": "autofs",
+          "mount_options": [
+            "rw",
+            "relatime",
+            "fd=33",
+            "pgrp=1",
+            "timeout=0",
+            "minproto=5",
+            "maxproto=5",
+            "direct",
+            "pipe_ino=13269"
+          ],
+          "devices": [
+            "systemd-1"
+          ]
+        },
+        "/dev/mqueue": {
+          "fs_type": "mqueue",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel"
+          ],
+          "devices": [
+            "mqueue"
+          ]
+        },
+        "/dev/hugepages": {
+          "fs_type": "hugetlbfs",
+          "mount_options": [
+            "rw",
+            "relatime",
+            "seclabel",
+            "pagesize=2M"
+          ],
+          "devices": [
+            "hugetlbfs"
+          ]
+        },
+        "/sys/kernel/debug": {
+          "fs_type": "debugfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel"
+          ],
+          "devices": [
+            "debugfs"
+          ]
+        },
+        "/sys/kernel/tracing": {
+          "fs_type": "tracefs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel"
+          ],
+          "devices": [
+            "tracefs"
+          ]
+        },
+        "/run/credentials/systemd-sysctl.service": {
+          "fs_type": "ramfs",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel",
+            "mode=700"
+          ],
+          "devices": [
+            "ramfs"
+          ]
+        },
+        "/sys/kernel/config": {
+          "fs_type": "configfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ],
+          "devices": [
+            "configfs"
+          ]
+        },
+        "/sys/fs/fuse/connections": {
+          "fs_type": "fusectl",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ],
+          "devices": [
+            "fusectl"
+          ]
+        },
+        "/run/credentials/systemd-tmpfiles-setup-dev.service": {
+          "fs_type": "ramfs",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel",
+            "mode=700"
+          ],
+          "devices": [
+            "ramfs"
+          ]
+        },
+        "/run/credentials/systemd-tmpfiles-setup.service": {
+          "fs_type": "ramfs",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel",
+            "mode=700"
+          ],
+          "devices": [
+            "ramfs"
+          ]
+        },
+        "/var/lib/nfs/rpc_pipefs": {
+          "fs_type": "rpc_pipefs",
+          "mount_options": [
+            "rw",
+            "relatime"
+          ],
+          "devices": [
+            "sunrpc"
+          ]
+        }
+      },
+      "by_pair": {
+        "devtmpfs,/dev": {
+          "device": "devtmpfs",
+          "kb_size": "4096",
+          "kb_used": "0",
+          "kb_available": "4096",
+          "percent_used": "0%",
+          "mount": "/dev",
+          "total_inodes": "119536",
+          "inodes_used": "313",
+          "inodes_available": "119223",
+          "inodes_percent_used": "1%",
+          "fs_type": "devtmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "seclabel",
+            "size=4096k",
+            "nr_inodes=119536",
+            "mode=755"
+          ]
+        },
+        "tmpfs,/dev/shm": {
+          "device": "tmpfs",
+          "kb_size": "492204",
+          "kb_used": "0",
+          "kb_available": "492204",
+          "percent_used": "0%",
+          "mount": "/dev/shm",
+          "total_inodes": "123051",
+          "inodes_used": "1",
+          "inodes_available": "123050",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "seclabel"
+          ]
+        },
+        "tmpfs,/run": {
+          "device": "tmpfs",
+          "kb_size": "196884",
+          "kb_used": "448",
+          "kb_available": "196436",
+          "percent_used": "1%",
+          "mount": "/run",
+          "total_inodes": "819200",
+          "inodes_used": "516",
+          "inodes_available": "818684",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "seclabel",
+            "size=196884k",
+            "nr_inodes=819200",
+            "mode=755"
+          ]
+        },
+        "/dev/xvda1,/": {
+          "device": "/dev/xvda1",
+          "kb_size": "8310764",
+          "kb_used": "3075860",
+          "kb_available": "5234904",
+          "percent_used": "38%",
+          "mount": "/",
+          "total_inodes": "4188096",
+          "inodes_used": "116491",
+          "inodes_available": "4071605",
+          "inodes_percent_used": "3%",
+          "fs_type": "xfs",
+          "mount_options": [
+            "rw",
+            "noatime",
+            "seclabel",
+            "attr2",
+            "inode64",
+            "logbufs=8",
+            "logbsize=32k",
+            "sunit=1024",
+            "swidth=1024",
+            "noquota"
+          ],
+          "uuid": "baa34875-c37a-4f91-8aa1-a47746f590d9",
+          "label": "/"
+        },
+        "tmpfs,/tmp": {
+          "device": "tmpfs",
+          "kb_size": "492208",
+          "kb_used": "0",
+          "kb_available": "492208",
+          "percent_used": "0%",
+          "mount": "/tmp",
+          "total_inodes": "1048576",
+          "inodes_used": "15",
+          "inodes_available": "1048561",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "seclabel",
+            "size=492208k",
+            "nr_inodes=1048576"
+          ]
+        },
+        "/dev/xvda128,/boot/efi": {
+          "device": "/dev/xvda128",
+          "kb_size": "10202",
+          "kb_used": "1318",
+          "kb_available": "8884",
+          "percent_used": "13%",
+          "mount": "/boot/efi",
+          "fs_type": "vfat",
+          "mount_options": [
+            "rw",
+            "noatime",
+            "fmask=0077",
+            "dmask=0077",
+            "codepage=437",
+            "iocharset=ascii",
+            "shortname=winnt",
+            "errors=remount-ro",
+            "x-systemd.automount"
+          ],
+          "uuid": "FE20-F7D6"
+        },
+        "tmpfs,/run/user/1000": {
+          "device": "tmpfs",
+          "kb_size": "98440",
+          "kb_used": "0",
+          "kb_available": "98440",
+          "percent_used": "0%",
+          "mount": "/run/user/1000",
+          "total_inodes": "24610",
+          "inodes_used": "14",
+          "inodes_available": "24596",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "relatime",
+            "seclabel",
+            "size=98440k",
+            "nr_inodes=24610",
+            "mode=700",
+            "uid=1000",
+            "gid=1000"
+          ]
+        },
+        "proc,/proc": {
+          "device": "proc",
+          "mount": "/proc",
+          "fs_type": "proc",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ]
+        },
+        "sysfs,/sys": {
+          "device": "sysfs",
+          "mount": "/sys",
+          "fs_type": "sysfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel"
+          ]
+        },
+        "securityfs,/sys/kernel/security": {
+          "device": "securityfs",
+          "mount": "/sys/kernel/security",
+          "fs_type": "securityfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ]
+        },
+        "devpts,/dev/pts": {
+          "device": "devpts",
+          "mount": "/dev/pts",
+          "fs_type": "devpts",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "noexec",
+            "relatime",
+            "seclabel",
+            "gid=5",
+            "mode=620",
+            "ptmxmode=000"
+          ]
+        },
+        "cgroup2,/sys/fs/cgroup": {
+          "device": "cgroup2",
+          "mount": "/sys/fs/cgroup",
+          "fs_type": "cgroup2",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel",
+            "nsdelegate",
+            "memory_recursiveprot"
+          ]
+        },
+        "pstore,/sys/fs/pstore": {
+          "device": "pstore",
+          "mount": "/sys/fs/pstore",
+          "fs_type": "pstore",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel"
+          ]
+        },
+        "bpf,/sys/fs/bpf": {
+          "device": "bpf",
+          "mount": "/sys/fs/bpf",
+          "fs_type": "bpf",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "mode=700"
+          ]
+        },
+        "selinuxfs,/sys/fs/selinux": {
+          "device": "selinuxfs",
+          "mount": "/sys/fs/selinux",
+          "fs_type": "selinuxfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "noexec",
+            "relatime"
+          ]
+        },
+        "systemd-1,/proc/sys/fs/binfmt_misc": {
+          "device": "systemd-1",
+          "mount": "/proc/sys/fs/binfmt_misc",
+          "fs_type": "autofs",
+          "mount_options": [
+            "rw",
+            "relatime",
+            "fd=33",
+            "pgrp=1",
+            "timeout=0",
+            "minproto=5",
+            "maxproto=5",
+            "direct",
+            "pipe_ino=13269"
+          ]
+        },
+        "mqueue,/dev/mqueue": {
+          "device": "mqueue",
+          "mount": "/dev/mqueue",
+          "fs_type": "mqueue",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel"
+          ]
+        },
+        "hugetlbfs,/dev/hugepages": {
+          "device": "hugetlbfs",
+          "mount": "/dev/hugepages",
+          "fs_type": "hugetlbfs",
+          "mount_options": [
+            "rw",
+            "relatime",
+            "seclabel",
+            "pagesize=2M"
+          ]
+        },
+        "debugfs,/sys/kernel/debug": {
+          "device": "debugfs",
+          "mount": "/sys/kernel/debug",
+          "fs_type": "debugfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel"
+          ]
+        },
+        "tracefs,/sys/kernel/tracing": {
+          "device": "tracefs",
+          "mount": "/sys/kernel/tracing",
+          "fs_type": "tracefs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel"
+          ]
+        },
+        "ramfs,/run/credentials/systemd-sysctl.service": {
+          "device": "ramfs",
+          "mount": "/run/credentials/systemd-sysctl.service",
+          "fs_type": "ramfs",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel",
+            "mode=700"
+          ]
+        },
+        "configfs,/sys/kernel/config": {
+          "device": "configfs",
+          "mount": "/sys/kernel/config",
+          "fs_type": "configfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ]
+        },
+        "fusectl,/sys/fs/fuse/connections": {
+          "device": "fusectl",
+          "mount": "/sys/fs/fuse/connections",
+          "fs_type": "fusectl",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ]
+        },
+        "ramfs,/run/credentials/systemd-tmpfiles-setup-dev.service": {
+          "device": "ramfs",
+          "mount": "/run/credentials/systemd-tmpfiles-setup-dev.service",
+          "fs_type": "ramfs",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel",
+            "mode=700"
+          ]
+        },
+        "systemd-1,/boot/efi": {
+          "device": "systemd-1",
+          "mount": "/boot/efi",
+          "fs_type": "autofs",
+          "mount_options": [
+            "rw",
+            "relatime",
+            "fd=52",
+            "pgrp=1",
+            "timeout=0",
+            "minproto=5",
+            "maxproto=5",
+            "direct",
+            "pipe_ino=14349"
+          ]
+        },
+        "ramfs,/run/credentials/systemd-tmpfiles-setup.service": {
+          "device": "ramfs",
+          "mount": "/run/credentials/systemd-tmpfiles-setup.service",
+          "fs_type": "ramfs",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "seclabel",
+            "mode=700"
+          ]
+        },
+        "sunrpc,/var/lib/nfs/rpc_pipefs": {
+          "device": "sunrpc",
+          "mount": "/var/lib/nfs/rpc_pipefs",
+          "fs_type": "rpc_pipefs",
+          "mount_options": [
+            "rw",
+            "relatime"
+          ]
+        },
+        "/dev/xvda,": {
+          "device": "/dev/xvda"
+        },
+        "/dev/xvda127,": {
+          "device": "/dev/xvda127"
+        }
+      }
+    },
+    "fips": {
+      "kernel": {
+        "enabled": false
+      }
+    },
+    "habitat": {
+      "version": "1.6.1243/20241227194506",
+      "packages": [
+        "https://www.chef.io/end-user-license-agreement"
+      ]
+    },
+    "init_package": "systemd",
+    "keys": {
+      "ssh": {
+        "host_ecdsa_public": "AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBA70hTa32w2ogR/pRvnuuP0wGEBwCQcNyaBEyjQ/w8urkFyqYwrhpRjNMcTTHBD5Ku7xR2rRqbcZqiLgOgD5rbo=",
+        "host_ecdsa_type": "ecdsa-sha2-nistp256",
+        "host_ed25519_public": "AAAAC3NzaC1lZDI1NTE5AAAAIGzhgJ9Crr78HZE0+ASw5ruALewnzq/IK0FSG/YuxGFx"
+      }
+    },
+    "block_device": {
+      "loop0": {
+        "size": "0",
+        "removable": "0",
+        "rotational": "1",
+        "physical_block_size": "512",
+        "logical_block_size": "512"
+      },
+      "loop1": {
+        "size": "0",
+        "removable": "0",
+        "rotational": "1",
+        "physical_block_size": "512",
+        "logical_block_size": "512"
+      },
+      "loop2": {
+        "size": "0",
+        "removable": "0",
+        "rotational": "1",
+        "physical_block_size": "512",
+        "logical_block_size": "512"
+      },
+      "loop3": {
+        "size": "0",
+        "removable": "0",
+        "rotational": "1",
+        "physical_block_size": "512",
+        "logical_block_size": "512"
+      },
+      "loop4": {
+        "size": "0",
+        "removable": "0",
+        "rotational": "1",
+        "physical_block_size": "512",
+        "logical_block_size": "512"
+      },
+      "loop5": {
+        "size": "0",
+        "removable": "0",
+        "rotational": "1",
+        "physical_block_size": "512",
+        "logical_block_size": "512"
+      },
+      "loop6": {
+        "size": "0",
+        "removable": "0",
+        "rotational": "1",
+        "physical_block_size": "512",
+        "logical_block_size": "512"
+      },
+      "loop7": {
+        "size": "0",
+        "removable": "0",
+        "rotational": "1",
+        "physical_block_size": "512",
+        "logical_block_size": "512"
+      },
+      "xvda": {
+        "size": "16777216",
+        "removable": "0",
+        "state": "Connected",
+        "rotational": "0",
+        "physical_block_size": "512",
+        "logical_block_size": "512"
+      }
+    },
+    "hostnamectl": {
+      "static_hostname": "ip-172-31-14-142.ap-south-1.compute.internal",
+      "icon_name": "computer-vm",
+      "chassis": "vm 🖴",
+      "machine_id": "ec267fa3a1161c866dfcf515d75b1291",
+      "boot_id": "66b3399aec114186b109fc3025c690da",
+      "virtualization": "xen",
+      "operating_system": "Amazon Linux 2023.11.20260406",
+      "cpe_os_name": "cpe:2.3:o:amazon:amazon_linux:2023",
+      "kernel": "Linux 6.1.166-197.305.amzn2023.x86_64",
+      "architecture": "x86-64",
+      "hardware_vendor": "Xen",
+      "hardware_model": "HVM domU",
+      "firmware_version": "4.11.amazon"
+    },
+    "machine_id": "ec267fa3a1161c866dfcf515d75b1291",
+    "os_release": {
+      "name": "Amazon Linux",
+      "version": "2023",
+      "id": "amzn",
+      "id_like": [
+        "fedora"
+      ],
+      "version_id": "2023",
+      "platform_id": "platform:al2023",
+      "pretty_name": "Amazon Linux 2023.11.20260406",
+      "ansi_color": "0;33",
+      "cpe_name": "cpe:2.3:o:amazon:amazon_linux:2023",
+      "home_url": "https://aws.amazon.com/linux/amazon-linux-2023/",
+      "documentation_url": "https://docs.aws.amazon.com/linux/",
+      "support_url": "https://aws.amazon.com/premiumsupport/",
+      "bug_report_url": "https://github.com/amazonlinux/amazon-linux-2023",
+      "vendor_name": "AWS",
+      "vendor_url": "https://aws.amazon.com/",
+      "support_end": "2029-06-30"
+    },
+    "systemd_paths": {
+      "temporary": "/tmp",
+      "temporary-large": "/var/tmp",
+      "system-binaries": "/usr/bin",
+      "system-include": "/usr/include",
+      "system-library-private": "/usr/lib",
+      "system-library-arch": "/usr/lib64",
+      "system-shared": "/usr/share",
+      "system-configuration-factory": "/usr/share/factory/etc",
+      "system-state-factory": "/usr/share/factory/var",
+      "system-configuration": "/etc",
+      "system-runtime": "/run",
+      "system-runtime-logs": "/run/log",
+      "system-state-private": "/var/lib",
+      "system-state-logs": "/var/log",
+      "system-state-cache": "/var/cache",
+      "system-state-spool": "/var/spool",
+      "user-binaries": "/root/.local/bin",
+      "user-library-private": "/root/.local/lib",
+      "user-library-arch": "/root/.local/lib/x86_64-linux-gnu",
+      "user-shared": "/root/.local/share",
+      "user-configuration": "/root/.config",
+      "user-state-cache": "/root/.cache",
+      "user": "/root",
+      "user-documents": "/root",
+      "user-music": "/root",
+      "user-pictures": "/root",
+      "user-videos": "/root",
+      "user-download": "/root",
+      "user-public": "/root",
+      "user-templates": "/root",
+      "user-desktop": "/root/Desktop",
+      "search-binaries": "/opt/chef-workstation/embedded/bin",
+      "search-binaries-default": "/usr/local/sbin",
+      "search-library-private": "/root/.local/lib",
+      "search-library-arch": "/root/.local/lib/x86_64-linux-gnu",
+      "search-shared": "/root/.local/share",
+      "search-configuration-factory": "/usr/local/share/factory/etc",
+      "search-state-factory": "/usr/local/share/factory/var",
+      "search-configuration": "/root/.config",
+      "systemd-util": "/usr/lib/systemd",
+      "systemd-system-unit": "/usr/lib/systemd/system",
+      "systemd-system-preset": "/usr/lib/systemd/system-preset",
+      "systemd-system-conf": "/etc/systemd/system",
+      "systemd-user-unit": "/usr/lib/systemd/user",
+      "systemd-user-preset": "/usr/lib/systemd/user-preset",
+      "systemd-user-conf": "/etc/systemd/user",
+      "systemd-search-system-unit": "/etc/systemd/system.control",
+      "systemd-search-user-unit": "/root/.config/systemd/user.control",
+      "systemd-system-generator": "/usr/lib/systemd/system-generators",
+      "systemd-user-generator": "/usr/lib/systemd/user-generators",
+      "systemd-search-system-generator": "/run/systemd/system-generators",
+      "systemd-search-user-generator": "/run/systemd/user-generators",
+      "systemd-sleep": "/usr/lib/systemd/system-sleep",
+      "systemd-shutdown": "/usr/lib/systemd/system-shutdown",
+      "tmpfiles": "/usr/lib/tmpfiles.d",
+      "sysusers": "/usr/lib/sysusers.d",
+      "sysctl": "/usr/lib/sysctl.d",
+      "binfmt": "/usr/lib/binfmt.d",
+      "modules-load": "/usr/lib/modules-load.d",
+      "catalog": "/usr/lib/systemd/catalog",
+      "systemd-search-network": "/etc/systemd/network"
+    },
+    "ohai_time": 1776065151.6573095,
+    "packages": {
+      "grub2-tools-minimal": {
+        "epoch": "1",
+        "version": "2.06",
+        "release": "61.amzn2023.0.21",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "vim-filesystem": {
+        "epoch": "2",
+        "version": "9.1.1591",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267925",
+        "arch": "noarch"
+      },
+      "elfutils-default-yama-scope": {
+        "epoch": "0",
+        "version": "0.188",
+        "release": "3.amzn2023.0.3",
+        "installdate": "1775267960",
+        "arch": "noarch"
+      },
+      "publicsuffix-list-dafsa": {
+        "epoch": "0",
+        "version": "20260116",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267925",
+        "arch": "noarch"
+      },
+      "libpwquality": {
+        "epoch": "0",
+        "version": "1.4.4",
+        "release": "6.amzn2023.0.2",
+        "installdate": "1775267961",
+        "arch": "x86_64"
+      },
+      "openblas-srpm-macros": {
+        "epoch": "0",
+        "version": "2",
+        "release": "9.amzn2023.0.2",
+        "installdate": "1775267925",
+        "arch": "noarch"
+      },
+      "which": {
+        "epoch": "0",
+        "version": "2.21",
+        "release": "26.amzn2023.0.2",
+        "installdate": "1775267961",
+        "arch": "x86_64"
+      },
+      "ncurses-libs": {
+        "epoch": "0",
+        "version": "6.6",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267925",
+        "arch": "x86_64"
+      },
+      "ca-certificates": {
+        "epoch": "0",
+        "version": "2025.2.76",
+        "release": "1.0.amzn2023.0.2",
+        "installdate": "1775267961",
+        "arch": "noarch"
+      },
+      "setup": {
+        "epoch": "0",
+        "version": "2.13.7",
+        "release": "3.amzn2023.0.2",
+        "installdate": "1775267925",
+        "arch": "noarch"
+      },
+      "kmod-libs": {
+        "epoch": "0",
+        "version": "29",
+        "release": "2.amzn2023.0.5",
+        "installdate": "1775267962",
+        "arch": "x86_64"
+      },
+      "libgcc": {
+        "epoch": "0",
+        "version": "14.2.1",
+        "release": "7.amzn2023.0.2",
+        "installdate": "1775267926",
+        "arch": "x86_64"
+      },
+      "systemd-resolved": {
+        "epoch": "0",
+        "version": "252.23",
+        "release": "11.amzn2023",
+        "installdate": "1775267962",
+        "arch": "x86_64"
+      },
+      "zlib": {
+        "epoch": "0",
+        "version": "1.2.11",
+        "release": "33.amzn2023.0.6",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "systemd-udev": {
+        "epoch": "0",
+        "version": "252.23",
+        "release": "11.amzn2023",
+        "installdate": "1775267963",
+        "arch": "x86_64"
+      },
+      "libstdc++": {
+        "epoch": "0",
+        "version": "14.2.1",
+        "release": "7.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "python3-six": {
+        "epoch": "0",
+        "version": "1.15.0",
+        "release": "5.amzn2023.0.2",
+        "installdate": "1775267966",
+        "arch": "noarch"
+      },
+      "libcom_err": {
+        "epoch": "0",
+        "version": "1.46.5",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "selinux-policy-targeted": {
+        "epoch": "0",
+        "version": "38.1.73",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267967",
+        "arch": "noarch"
+      },
+      "libxml2": {
+        "epoch": "0",
+        "version": "2.10.4",
+        "release": "1.amzn2023.0.18",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "python3-dateutil": {
+        "epoch": "1",
+        "version": "2.8.1",
+        "release": "3.amzn2023.0.2",
+        "installdate": "1775267993",
+        "arch": "noarch"
+      },
+      "libunistring": {
+        "epoch": "0",
+        "version": "0.9.10",
+        "release": "10.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "openssl": {
+        "epoch": "1",
+        "version": "3.5.5",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267993",
+        "arch": "x86_64"
+      },
+      "readline": {
+        "epoch": "0",
+        "version": "8.1",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "openldap": {
+        "epoch": "0",
+        "version": "2.4.57",
+        "release": "6.amzn2023.0.7",
+        "installdate": "1775267994",
+        "arch": "x86_64"
+      },
+      "libacl": {
+        "epoch": "0",
+        "version": "2.3.1",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "python3-idna": {
+        "epoch": "0",
+        "version": "2.10",
+        "release": "3.amzn2023.0.3",
+        "installdate": "1775267994",
+        "arch": "noarch"
+      },
+      "libselinux": {
+        "epoch": "0",
+        "version": "3.4",
+        "release": "5.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "python3-prompt-toolkit": {
+        "epoch": "0",
+        "version": "3.0.24",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267995",
+        "arch": "noarch"
+      },
+      "libsemanage": {
+        "epoch": "0",
+        "version": "3.4",
+        "release": "5.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "quota": {
+        "epoch": "1",
+        "version": "4.06",
+        "release": "4.amzn2023.0.2",
+        "installdate": "1775267995",
+        "arch": "x86_64"
+      },
+      "file-libs": {
+        "epoch": "0",
+        "version": "5.39",
+        "release": "7.amzn2023.0.4",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "python3-libstoragemgmt": {
+        "epoch": "0",
+        "version": "1.9.4",
+        "release": "5.amzn2023.0.2",
+        "installdate": "1775267995",
+        "arch": "x86_64"
+      },
+      "p11-kit": {
+        "epoch": "0",
+        "version": "0.24.1",
+        "release": "2.amzn2023.0.3",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "python3-hawkey": {
+        "epoch": "0",
+        "version": "0.69.0",
+        "release": "8.amzn2023.0.6",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "file": {
+        "epoch": "0",
+        "version": "5.39",
+        "release": "7.amzn2023.0.4",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "net-tools": {
+        "epoch": "0",
+        "version": "2.0",
+        "release": "0.59.20160912git.amzn2023.0.3",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "hunspell-en-US": {
+        "epoch": "0",
+        "version": "0.20201207",
+        "release": "10.amzn2023.0.1",
+        "installdate": "1775267927",
+        "arch": "noarch"
+      },
+      "rpm-sign-libs": {
+        "epoch": "0",
+        "version": "4.16.1.3",
+        "release": "29.amzn2023.0.6",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "gmp": {
+        "epoch": "1",
+        "version": "6.2.1",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "openssl-pkcs11": {
+        "epoch": "0",
+        "version": "0.4.12",
+        "release": "3.amzn2023.0.1",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "libverto": {
+        "epoch": "0",
+        "version": "0.3.2",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "binutils": {
+        "epoch": "0",
+        "version": "2.41",
+        "release": "50.amzn2023.0.5",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "libassuan": {
+        "epoch": "0",
+        "version": "2.5.5",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "sssd-common": {
+        "epoch": "0",
+        "version": "2.9.4",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267997",
+        "arch": "x86_64"
+      },
+      "xz": {
+        "epoch": "0",
+        "version": "5.2.5",
+        "release": "9.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "ec2-utils": {
+        "epoch": "0",
+        "version": "2.2.0",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267997",
+        "arch": "noarch"
+      },
+      "groff-base": {
+        "epoch": "0",
+        "version": "1.22.4",
+        "release": "7.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-attrs": {
+        "epoch": "0",
+        "version": "20.3.0",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267997",
+        "arch": "noarch"
+      },
+      "jemalloc": {
+        "epoch": "0",
+        "version": "5.2.1",
+        "release": "7.amzn2023",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-colorama": {
+        "epoch": "0",
+        "version": "0.4.4",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267997",
+        "arch": "noarch"
+      },
+      "libmnl": {
+        "epoch": "0",
+        "version": "1.0.4",
+        "release": "13.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-jsonpatch": {
+        "epoch": "0",
+        "version": "1.21",
+        "release": "14.amzn2023.0.2",
+        "installdate": "1775267997",
+        "arch": "noarch"
+      },
+      "libsss_idmap": {
+        "epoch": "0",
+        "version": "2.9.4",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-lockfile": {
+        "epoch": "1",
+        "version": "0.12.2",
+        "release": "5.amzn2023.0.3",
+        "installdate": "1775267998",
+        "arch": "noarch"
+      },
+      "libyaml": {
+        "epoch": "0",
+        "version": "0.2.5",
+        "release": "5.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-oauthlib": {
+        "epoch": "0",
+        "version": "3.0.2",
+        "release": "9.amzn2023.0.3",
+        "installdate": "1775267998",
+        "arch": "noarch"
+      },
+      "coreutils-common": {
+        "epoch": "0",
+        "version": "8.32",
+        "release": "30.amzn2023.0.5",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-prettytable": {
+        "epoch": "0",
+        "version": "0.7.2",
+        "release": "25.amzn2023.0.2",
+        "installdate": "1775267998",
+        "arch": "noarch"
+      },
+      "perl-File-Path": {
+        "epoch": "0",
+        "version": "2.18",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "noarch"
+      },
+      "python3-pysocks": {
+        "epoch": "0",
+        "version": "1.7.1",
+        "release": "8.amzn2023.0.2",
+        "installdate": "1775267998",
+        "arch": "noarch"
+      },
+      "perl-Term-ANSIColor": {
+        "epoch": "0",
+        "version": "5.01",
+        "release": "459.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "noarch"
+      },
+      "python3-babel": {
+        "epoch": "0",
+        "version": "2.9.1",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267998",
+        "arch": "noarch"
+      },
+      "perl-File-Temp": {
+        "epoch": "1",
+        "version": "0.231.200",
+        "release": "2.amzn2023.0.1",
+        "installdate": "1775267937",
+        "arch": "noarch"
+      },
+      "python3-policycoreutils": {
+        "epoch": "0",
+        "version": "3.4",
+        "release": "6.amzn2023.0.2",
+        "installdate": "1775267999",
+        "arch": "noarch"
+      },
+      "perl-SelectSaver": {
+        "epoch": "0",
+        "version": "1.02",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267937",
+        "arch": "noarch"
+      },
+      "ec2-instance-connect-selinux": {
+        "epoch": "0",
+        "version": "1.1",
+        "release": "19.amzn2023",
+        "installdate": "1775267999",
+        "arch": "noarch"
+      },
+      "perl-Pod-Perldoc": {
+        "epoch": "0",
+        "version": "3.28.01",
+        "release": "459.amzn2023.0.3",
+        "installdate": "1775267954",
+        "arch": "noarch"
+      },
+      "hwdata": {
+        "epoch": "0",
+        "version": "0.384",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775268020",
+        "arch": "noarch"
+      },
+      "perl-mro": {
+        "epoch": "0",
+        "version": "1.23",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267954",
+        "arch": "x86_64"
+      },
+      "python-srpm-macros": {
+        "epoch": "0",
+        "version": "3.9",
+        "release": "41.amzn2023.0.6",
+        "installdate": "1775268020",
+        "arch": "noarch"
+      },
+      "perl-Errno": {
+        "epoch": "0",
+        "version": "1.30",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267954",
+        "arch": "x86_64"
+      },
+      "bind-license": {
+        "epoch": "32",
+        "version": "9.18.33",
+        "release": "1.amzn2023.0.5",
+        "installdate": "1775268020",
+        "arch": "noarch"
+      },
+      "perl-Scalar-List-Utils": {
+        "epoch": "4",
+        "version": "1.56",
+        "release": "459.amzn2023.0.2",
+        "installdate": "1775267954",
+        "arch": "x86_64"
+      },
+      "pciutils": {
+        "epoch": "0",
+        "version": "3.7.0",
+        "release": "3.amzn2023.0.2",
+        "installdate": "1775268021",
+        "arch": "x86_64"
+      },
+      "perl-parent": {
+        "epoch": "1",
+        "version": "0.238",
+        "release": "458.amzn2023.0.2",
+        "installdate": "1775267955",
+        "arch": "noarch"
+      },
+      "awscli-2": {
+        "epoch": "0",
+        "version": "2.33.15",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775268030",
+        "arch": "noarch"
+      },
+      "perl-Carp": {
+        "epoch": "0",
+        "version": "1.50",
+        "release": "458.amzn2023.0.2",
+        "installdate": "1775267955",
+        "arch": "noarch"
+      },
+      "dnf-plugin-support-info": {
+        "epoch": "0",
+        "version": "1.11",
+        "release": "1.amzn2023",
+        "installdate": "1775268032",
+        "arch": "noarch"
+      },
+      "perl-libs": {
+        "epoch": "4",
+        "version": "5.32.1",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267955",
+        "arch": "x86_64"
+      },
+      "kpatch-runtime": {
+        "epoch": "0",
+        "version": "0.9.10",
+        "release": "1.amzn2023.0.4",
+        "installdate": "1775268033",
+        "arch": "noarch"
+      },
+      "gettext-libs": {
+        "epoch": "0",
+        "version": "0.21",
+        "release": "4.amzn2023.0.2",
+        "installdate": "1775267955",
+        "arch": "x86_64"
+      },
+      "nfs-utils": {
+        "epoch": "1",
+        "version": "2.5.4",
+        "release": "2.rc3.amzn2023.0.3",
+        "installdate": "1775268033",
+        "arch": "x86_64"
+      },
+      "boost-filesystem": {
+        "epoch": "0",
+        "version": "1.75.0",
+        "release": "4.amzn2023.0.4",
+        "installdate": "1775267955",
+        "arch": "x86_64"
+      },
+      "cyrus-sasl-plain": {
+        "epoch": "0",
+        "version": "2.1.27",
+        "release": "18.amzn2023.0.3",
+        "installdate": "1775268033",
+        "arch": "x86_64"
+      },
+      "libmetalink": {
+        "epoch": "0",
+        "version": "0.1.3",
+        "release": "14.amzn2023.0.2",
+        "installdate": "1775267956",
+        "arch": "x86_64"
+      },
+      "initscripts": {
+        "epoch": "0",
+        "version": "10.09",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775268033",
+        "arch": "x86_64"
+      },
+      "attr": {
+        "epoch": "0",
+        "version": "2.5.1",
+        "release": "3.amzn2023.0.2",
+        "installdate": "1775267956",
+        "arch": "x86_64"
+      },
+      "openssh-clients": {
+        "epoch": "0",
+        "version": "8.7p1",
+        "release": "8.amzn2023.0.16",
+        "installdate": "1775268034",
+        "arch": "x86_64"
+      },
+      "libss": {
+        "epoch": "0",
+        "version": "1.46.5",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "at": {
+        "epoch": "0",
+        "version": "3.1.23",
+        "release": "6.amzn2023.0.2",
+        "installdate": "1775268034",
+        "arch": "x86_64"
+      },
+      "tbb": {
+        "epoch": "0",
+        "version": "2020.3",
+        "release": "7.amzn2023.0.2",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "update-motd": {
+        "epoch": "0",
+        "version": "2.3",
+        "release": "1.amzn2023",
+        "installdate": "1775268035",
+        "arch": "noarch"
+      },
+      "cpio": {
+        "epoch": "0",
+        "version": "2.13",
+        "release": "13.amzn2023.0.3",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "cloud-utils-growpart": {
+        "epoch": "0",
+        "version": "0.31",
+        "release": "8.amzn2023.0.3",
+        "installdate": "1775268035",
+        "arch": "x86_64"
+      },
+      "gpm-libs": {
+        "epoch": "0",
+        "version": "1.20.7",
+        "release": "26.amzn2023.amzn2023.0.3",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "vim-enhanced": {
+        "epoch": "2",
+        "version": "9.1.1591",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775268036",
+        "arch": "x86_64"
+      },
+      "less": {
+        "epoch": "0",
+        "version": "608",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "sysstat": {
+        "epoch": "0",
+        "version": "12.5.6",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775268036",
+        "arch": "x86_64"
+      },
+      "libeconf": {
+        "epoch": "0",
+        "version": "0.7.9",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "hunspell-en": {
+        "epoch": "0",
+        "version": "0.20201207",
+        "release": "10.amzn2023.0.1",
+        "installdate": "1775268036",
+        "arch": "noarch"
+      },
+      "libpath_utils": {
+        "epoch": "0",
+        "version": "0.2.1",
+        "release": "47.amzn2023.0.2",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "tar": {
+        "epoch": "2",
+        "version": "1.34",
+        "release": "1.amzn2023.0.4",
+        "installdate": "1775268036",
+        "arch": "x86_64"
+      },
+      "libsigsegv": {
+        "epoch": "0",
+        "version": "2.13",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267958",
+        "arch": "x86_64"
+      },
+      "bc": {
+        "epoch": "0",
+        "version": "1.07.1",
+        "release": "14.amzn2023.0.2",
+        "installdate": "1775268037",
+        "arch": "x86_64"
+      },
+      "libuv": {
+        "epoch": "1",
+        "version": "1.51.0",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267958",
+        "arch": "x86_64"
+      },
+      "libaio": {
+        "epoch": "0",
+        "version": "0.3.111",
+        "release": "11.amzn2023.0.2",
+        "installdate": "1775268043",
+        "arch": "x86_64"
+      },
+      "gpgme": {
+        "epoch": "0",
+        "version": "1.23.2",
+        "release": "182.amzn2023.0.1",
+        "installdate": "1775267958",
+        "arch": "x86_64"
+      },
+      "sysctl-defaults": {
+        "epoch": "0",
+        "version": "1.0",
+        "release": "3.amzn2023",
+        "installdate": "1775268043",
+        "arch": "noarch"
+      },
+      "psmisc": {
+        "epoch": "0",
+        "version": "23.4",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267958",
+        "arch": "x86_64"
+      },
+      "userspace-rcu": {
+        "epoch": "0",
+        "version": "0.12.1",
+        "release": "3.amzn2023.0.4",
+        "installdate": "1775267958",
+        "arch": "x86_64"
+      },
+      "efi-filesystem": {
+        "epoch": "0",
+        "version": "5",
+        "release": "4.amzn2023.0.5",
+        "installdate": "1775267959",
+        "arch": "noarch"
+      },
+      "package-notes-srpm-macros": {
+        "epoch": "0",
+        "version": "0.4",
+        "release": "18.amzn2023.0.5",
+        "installdate": "1775267959",
+        "arch": "noarch"
+      },
+      "libreport-filesystem": {
+        "epoch": "0",
+        "version": "2.15.2",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267959",
+        "arch": "noarch"
+      },
+      "python3-pip-wheel": {
+        "epoch": "0",
+        "version": "21.3.1",
+        "release": "2.amzn2023.0.16",
+        "installdate": "1775267959",
+        "arch": "noarch"
+      },
+      "krb5-libs": {
+        "epoch": "0",
+        "version": "1.21.3",
+        "release": "6.amzn2023.0.1",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "libcurl-minimal": {
+        "epoch": "0",
+        "version": "8.17.0",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "crypto-policies": {
+        "epoch": "0",
+        "version": "20240828",
+        "release": "2.git626aa59.amzn2023.0.1",
+        "installdate": "1775267960",
+        "arch": "noarch"
+      },
+      "openssh": {
+        "epoch": "0",
+        "version": "8.7p1",
+        "release": "8.amzn2023.0.16",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "tzdata": {
+        "epoch": "0",
+        "version": "2026a",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267925",
+        "arch": "noarch"
+      },
+      "rpm": {
+        "epoch": "0",
+        "version": "4.16.1.3",
+        "release": "29.amzn2023.0.6",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "vim-data": {
+        "epoch": "2",
+        "version": "9.1.1591",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267925",
+        "arch": "noarch"
+      },
+      "device-mapper": {
+        "epoch": "0",
+        "version": "1.02.185",
+        "release": "1.amzn2023.0.5",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "rust-toolset-srpm-macros": {
+        "epoch": "0",
+        "version": "1.93.0",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267925",
+        "arch": "noarch"
+      },
+      "elfutils-debuginfod-client": {
+        "epoch": "0",
+        "version": "0.188",
+        "release": "3.amzn2023.0.3",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "python3-setuptools-wheel": {
+        "epoch": "0",
+        "version": "59.6.0",
+        "release": "2.amzn2023.0.6",
+        "installdate": "1775267925",
+        "arch": "noarch"
+      },
+      "elfutils-libs": {
+        "epoch": "0",
+        "version": "0.188",
+        "release": "3.amzn2023.0.3",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "pkgconf-m4": {
+        "epoch": "0",
+        "version": "1.8.0",
+        "release": "4.amzn2023.0.2",
+        "installdate": "1775267925",
+        "arch": "noarch"
+      },
+      "pam": {
+        "epoch": "0",
+        "version": "1.5.1",
+        "release": "8.amzn2023.0.8",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "pcre2-syntax": {
+        "epoch": "0",
+        "version": "10.40",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267925",
+        "arch": "noarch"
+      },
+      "libfdisk": {
+        "epoch": "0",
+        "version": "2.37.4",
+        "release": "1.amzn2023.0.4",
+        "installdate": "1775267961",
+        "arch": "x86_64"
+      },
+      "ocaml-srpm-macros": {
+        "epoch": "0",
+        "version": "6",
+        "release": "6.amzn2023.0.2",
+        "installdate": "1775267925",
+        "arch": "noarch"
+      },
+      "util-linux-core": {
+        "epoch": "0",
+        "version": "2.37.4",
+        "release": "1.amzn2023.0.4",
+        "installdate": "1775267961",
+        "arch": "x86_64"
+      },
+      "kernel-livepatch-repo-s3": {
+        "epoch": "0",
+        "version": "2023.11.20260406",
+        "release": "0.amzn2023",
+        "installdate": "1775267925",
+        "arch": "noarch"
+      },
+      "coreutils": {
+        "epoch": "0",
+        "version": "8.32",
+        "release": "30.amzn2023.0.5",
+        "installdate": "1775267961",
+        "arch": "x86_64"
+      },
+      "amazon-linux-repo-s3": {
+        "epoch": "0",
+        "version": "2023.11.20260406",
+        "release": "0.amzn2023",
+        "installdate": "1775267925",
+        "arch": "noarch"
+      },
+      "util-linux": {
+        "epoch": "0",
+        "version": "2.37.4",
+        "release": "1.amzn2023.0.4",
+        "installdate": "1775267961",
+        "arch": "x86_64"
+      },
+      "system-release": {
+        "epoch": "0",
+        "version": "2023.11.20260406",
+        "release": "0.amzn2023",
+        "installdate": "1775267925",
+        "arch": "noarch"
+      },
+      "openssl-libs": {
+        "epoch": "1",
+        "version": "3.5.5",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267962",
+        "arch": "x86_64"
+      },
+      "filesystem": {
+        "epoch": "0",
+        "version": "3.14",
+        "release": "5.amzn2023.0.3",
+        "installdate": "1775267925",
+        "arch": "x86_64"
+      },
+      "kmod": {
+        "epoch": "0",
+        "version": "29",
+        "release": "2.amzn2023.0.5",
+        "installdate": "1775267962",
+        "arch": "x86_64"
+      },
+      "glibc-all-langpacks": {
+        "epoch": "0",
+        "version": "2.34",
+        "release": "231.amzn2023.0.3",
+        "installdate": "1775267926",
+        "arch": "x86_64"
+      },
+      "cryptsetup-libs": {
+        "epoch": "0",
+        "version": "2.6.1",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267962",
+        "arch": "x86_64"
+      },
+      "glibc-gconv-extra": {
+        "epoch": "0",
+        "version": "2.34",
+        "release": "231.amzn2023.0.3",
+        "installdate": "1775267926",
+        "arch": "x86_64"
+      },
+      "systemd-pam": {
+        "epoch": "0",
+        "version": "252.23",
+        "release": "11.amzn2023",
+        "installdate": "1775267962",
+        "arch": "x86_64"
+      },
+      "glibc": {
+        "epoch": "0",
+        "version": "2.34",
+        "release": "231.amzn2023.0.3",
+        "installdate": "1775267926",
+        "arch": "x86_64"
+      },
+      "systemd": {
+        "epoch": "0",
+        "version": "252.23",
+        "release": "11.amzn2023",
+        "installdate": "1775267963",
+        "arch": "x86_64"
+      },
+      "popt": {
+        "epoch": "0",
+        "version": "1.18",
+        "release": "6.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "libfido2": {
+        "epoch": "0",
+        "version": "1.10.0",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267963",
+        "arch": "x86_64"
+      },
+      "xz-libs": {
+        "epoch": "0",
+        "version": "5.2.5",
+        "release": "9.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "os-prober": {
+        "epoch": "0",
+        "version": "1.77",
+        "release": "7.amzn2023.0.3",
+        "installdate": "1775267966",
+        "arch": "x86_64"
+      },
+      "libcap": {
+        "epoch": "0",
+        "version": "2.73",
+        "release": "1.amzn2023.0.6",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "glib2": {
+        "epoch": "0",
+        "version": "2.82.2",
+        "release": "769.amzn2023",
+        "installdate": "1775267966",
+        "arch": "x86_64"
+      },
+      "bzip2-libs": {
+        "epoch": "0",
+        "version": "1.0.8",
+        "release": "6.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "policycoreutils": {
+        "epoch": "0",
+        "version": "3.4",
+        "release": "6.amzn2023.0.2",
+        "installdate": "1775267967",
+        "arch": "x86_64"
+      },
+      "libxcrypt": {
+        "epoch": "0",
+        "version": "4.4.33",
+        "release": "7.amzn2023",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "selinux-policy": {
+        "epoch": "0",
+        "version": "38.1.73",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267967",
+        "arch": "noarch"
+      },
+      "sqlite-libs": {
+        "epoch": "0",
+        "version": "3.40.0",
+        "release": "1.amzn2023.0.7",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "libtirpc": {
+        "epoch": "0",
+        "version": "1.3.3",
+        "release": "0.amzn2023",
+        "installdate": "1775267993",
+        "arch": "x86_64"
+      },
+      "libzstd": {
+        "epoch": "0",
+        "version": "1.5.5",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "python3-libselinux": {
+        "epoch": "0",
+        "version": "3.4",
+        "release": "5.amzn2023.0.2",
+        "installdate": "1775267993",
+        "arch": "x86_64"
+      },
+      "grep": {
+        "epoch": "0",
+        "version": "3.8",
+        "release": "1.amzn2023.0.4",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "libmodulemd": {
+        "epoch": "0",
+        "version": "2.13.0",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267993",
+        "arch": "x86_64"
+      },
+      "libidn2": {
+        "epoch": "0",
+        "version": "2.3.2",
+        "release": "1.amzn2023.0.5",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "libsolv": {
+        "epoch": "0",
+        "version": "0.7.22",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267993",
+        "arch": "x86_64"
+      },
+      "nspr": {
+        "epoch": "0",
+        "version": "4.35.0",
+        "release": "6.amzn2023.0.1",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "xfsprogs": {
+        "epoch": "0",
+        "version": "6.12.0",
+        "release": "3.amzn2023.0.1",
+        "installdate": "1775267994",
+        "arch": "x86_64"
+      },
+      "alternatives": {
+        "epoch": "0",
+        "version": "1.15",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "cyrus-sasl-lib": {
+        "epoch": "0",
+        "version": "2.1.27",
+        "release": "18.amzn2023.0.3",
+        "installdate": "1775267994",
+        "arch": "x86_64"
+      },
+      "libattr": {
+        "epoch": "0",
+        "version": "2.5.1",
+        "release": "3.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "libldb": {
+        "epoch": "0",
+        "version": "2.6.2",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267994",
+        "arch": "x86_64"
+      },
+      "libcap-ng": {
+        "epoch": "0",
+        "version": "0.8.2",
+        "release": "4.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "python3-docutils": {
+        "epoch": "0",
+        "version": "0.16",
+        "release": "4.amzn2023.0.2",
+        "installdate": "1775267994",
+        "arch": "noarch"
+      },
+      "libsepol": {
+        "epoch": "0",
+        "version": "3.4",
+        "release": "3.amzn2023.0.3",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "python3-ruamel-yaml": {
+        "epoch": "0",
+        "version": "0.16.6",
+        "release": "5.amzn2023.0.2",
+        "installdate": "1775267994",
+        "arch": "x86_64"
+      },
+      "sed": {
+        "epoch": "0",
+        "version": "4.8",
+        "release": "7.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "python3-wcwidth": {
+        "epoch": "0",
+        "version": "0.2.5",
+        "release": "3.amzn2023.0.2",
+        "installdate": "1775267994",
+        "arch": "noarch"
+      },
+      "libtalloc": {
+        "epoch": "0",
+        "version": "2.3.4",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "sssd-nfs-idmap": {
+        "epoch": "0",
+        "version": "2.9.4",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267995",
+        "arch": "x86_64"
+      },
+      "shadow-utils": {
+        "epoch": "2",
+        "version": "4.9",
+        "release": "12.amzn2023.0.4",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "python3-libsemanage": {
+        "epoch": "0",
+        "version": "3.4",
+        "release": "5.amzn2023.0.2",
+        "installdate": "1775267995",
+        "arch": "x86_64"
+      },
+      "procps-ng": {
+        "epoch": "0",
+        "version": "3.3.17",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "rpcbind": {
+        "epoch": "0",
+        "version": "1.2.6",
+        "release": "0.amzn2023.0.2",
+        "installdate": "1775267995",
+        "arch": "x86_64"
+      },
+      "expat": {
+        "epoch": "0",
+        "version": "2.6.3",
+        "release": "1.amzn2023.0.4",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "libstoragemgmt": {
+        "epoch": "0",
+        "version": "1.9.4",
+        "release": "5.amzn2023.0.2",
+        "installdate": "1775267995",
+        "arch": "x86_64"
+      },
+      "libffi": {
+        "epoch": "0",
+        "version": "3.4.4",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "librepo": {
+        "epoch": "0",
+        "version": "1.14.5",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267995",
+        "arch": "x86_64"
+      },
+      "libgpg-error": {
+        "epoch": "0",
+        "version": "1.42",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "python3-libdnf": {
+        "epoch": "0",
+        "version": "0.69.0",
+        "release": "8.amzn2023.0.6",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "grub2-common": {
+        "epoch": "1",
+        "version": "2.06",
+        "release": "61.amzn2023.0.21",
+        "installdate": "1775267927",
+        "arch": "noarch"
+      },
+      "acpid": {
+        "epoch": "0",
+        "version": "2.0.32",
+        "release": "4.amzn2023.0.3",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "libtevent": {
+        "epoch": "0",
+        "version": "0.13.0",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "logrotate": {
+        "epoch": "0",
+        "version": "3.20.1",
+        "release": "2.amzn2023.0.3",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "hunspell-en-GB": {
+        "epoch": "0",
+        "version": "0.20201207",
+        "release": "10.amzn2023.0.1",
+        "installdate": "1775267927",
+        "arch": "noarch"
+      },
+      "openssh-server": {
+        "epoch": "0",
+        "version": "8.7p1",
+        "release": "8.amzn2023.0.16",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "hunspell": {
+        "epoch": "0",
+        "version": "1.7.0",
+        "release": "9.amzn2023.0.3",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "rpm-plugin-systemd-inhibit": {
+        "epoch": "0",
+        "version": "4.16.1.3",
+        "release": "29.amzn2023.0.6",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "gdbm-libs": {
+        "epoch": "1",
+        "version": "1.19",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "python3-rpm": {
+        "epoch": "0",
+        "version": "4.16.1.3",
+        "release": "29.amzn2023.0.6",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "libedit": {
+        "epoch": "0",
+        "version": "3.1",
+        "release": "38.20210714cvs.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "libsss_certmap": {
+        "epoch": "0",
+        "version": "2.9.4",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "libref_array": {
+        "epoch": "0",
+        "version": "0.1.5",
+        "release": "47.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "sbsigntools": {
+        "epoch": "0",
+        "version": "0.9.4",
+        "release": "8.amzn2023.0.2",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "lmdb-libs": {
+        "epoch": "0",
+        "version": "0.9.29",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "e2fsprogs": {
+        "epoch": "0",
+        "version": "1.46.5",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "nettle": {
+        "epoch": "0",
+        "version": "3.10.1",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "nss-sysinit": {
+        "epoch": "0",
+        "version": "3.90.0",
+        "release": "6.amzn2023.0.1",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "libutempter": {
+        "epoch": "0",
+        "version": "1.2.1",
+        "release": "4.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "sssd-client": {
+        "epoch": "0",
+        "version": "2.9.4",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "libpsl": {
+        "epoch": "0",
+        "version": "0.21.5",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "dyninst": {
+        "epoch": "0",
+        "version": "10.2.1",
+        "release": "6.amzn2023.0.2",
+        "installdate": "1775267997",
+        "arch": "x86_64"
+      },
+      "libtextstyle": {
+        "epoch": "0",
+        "version": "0.21",
+        "release": "4.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "lua-srpm-macros": {
+        "epoch": "0",
+        "version": "1",
+        "release": "4.amzn2023.0.2",
+        "installdate": "1775267997",
+        "arch": "noarch"
+      },
+      "gdisk": {
+        "epoch": "0",
+        "version": "1.0.8",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "amazon-chrony-config": {
+        "epoch": "0",
+        "version": "4.3",
+        "release": "1.amzn2023.0.6",
+        "installdate": "1775267997",
+        "arch": "noarch"
+      },
+      "diffutils": {
+        "epoch": "0",
+        "version": "3.8",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python-chevron": {
+        "epoch": "0",
+        "version": "0.13.1",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267997",
+        "arch": "x86_64"
+      },
+      "jansson": {
+        "epoch": "0",
+        "version": "2.14",
+        "release": "0.amzn2023",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-audit": {
+        "epoch": "0",
+        "version": "3.1.5",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267997",
+        "arch": "x86_64"
+      },
+      "libbasicobjects": {
+        "epoch": "0",
+        "version": "0.1.1",
+        "release": "47.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-chardet": {
+        "epoch": "0",
+        "version": "4.0.0",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267997",
+        "arch": "noarch"
+      },
+      "libdhash": {
+        "epoch": "0",
+        "version": "0.5.0",
+        "release": "47.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-gpg": {
+        "epoch": "0",
+        "version": "1.23.2",
+        "release": "182.amzn2023.0.1",
+        "installdate": "1775267997",
+        "arch": "x86_64"
+      },
+      "libnghttp2": {
+        "epoch": "0",
+        "version": "1.59.0",
+        "release": "3.amzn2023.0.1",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-jsonpointer": {
+        "epoch": "0",
+        "version": "2.0",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267997",
+        "arch": "noarch"
+      },
+      "libseccomp": {
+        "epoch": "0",
+        "version": "2.5.3",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-libcomps": {
+        "epoch": "0",
+        "version": "0.1.20",
+        "release": "1.amzn2023",
+        "installdate": "1775267997",
+        "arch": "x86_64"
+      },
+      "libtasn1": {
+        "epoch": "0",
+        "version": "4.19.0",
+        "release": "1.amzn2023.0.6",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "dnf": {
+        "epoch": "0",
+        "version": "4.14.0",
+        "release": "1.amzn2023.0.6",
+        "installdate": "1775267998",
+        "arch": "noarch"
+      },
+      "libtdb": {
+        "epoch": "0",
+        "version": "1.4.7",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-daemon": {
+        "epoch": "0",
+        "version": "2.3.0",
+        "release": "4.amzn2023.0.2",
+        "installdate": "1775267998",
+        "arch": "noarch"
+      },
+      "ncurses": {
+        "epoch": "0",
+        "version": "6.6",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-netifaces": {
+        "epoch": "0",
+        "version": "0.10.6",
+        "release": "13.amzn2023.0.2",
+        "installdate": "1775267998",
+        "arch": "x86_64"
+      },
+      "protobuf-c": {
+        "epoch": "0",
+        "version": "1.5.0",
+        "release": "4.amzn2023.0.1",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-ply": {
+        "epoch": "0",
+        "version": "3.11",
+        "release": "11.amzn2023.0.2",
+        "installdate": "1775267998",
+        "arch": "noarch"
+      },
+      "perl-Text-Tabs+Wrap": {
+        "epoch": "0",
+        "version": "2021.0726",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267937",
+        "arch": "noarch"
+      },
+      "python3-cffi": {
+        "epoch": "0",
+        "version": "1.14.5",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267998",
+        "arch": "x86_64"
+      },
+      "perl-Time-Local": {
+        "epoch": "2",
+        "version": "1.300",
+        "release": "5.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "noarch"
+      },
+      "python3-pyrsistent": {
+        "epoch": "0",
+        "version": "0.17.3",
+        "release": "6.amzn2023.0.2",
+        "installdate": "1775267998",
+        "arch": "x86_64"
+      },
+      "perl-Pod-Escapes": {
+        "epoch": "1",
+        "version": "1.07",
+        "release": "458.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "noarch"
+      },
+      "python3-pyserial": {
+        "epoch": "0",
+        "version": "3.4",
+        "release": "10.amzn2023.0.2",
+        "installdate": "1775267998",
+        "arch": "noarch"
+      },
+      "perl-POSIX": {
+        "epoch": "0",
+        "version": "1.94",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-urllib3": {
+        "epoch": "0",
+        "version": "1.25.10",
+        "release": "5.amzn2023.0.6",
+        "installdate": "1775267998",
+        "arch": "noarch"
+      },
+      "perl-IPC-Open3": {
+        "epoch": "0",
+        "version": "1.21",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267937",
+        "arch": "noarch"
+      },
+      "python3-pytz": {
+        "epoch": "0",
+        "version": "2022.7.1",
+        "release": "1.amzn2023",
+        "installdate": "1775267998",
+        "arch": "noarch"
+      },
+      "perl-subs": {
+        "epoch": "0",
+        "version": "1.03",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267937",
+        "arch": "noarch"
+      },
+      "python3-jinja2": {
+        "epoch": "0",
+        "version": "2.11.3",
+        "release": "1.amzn2023.0.6",
+        "installdate": "1775267998",
+        "arch": "noarch"
+      },
+      "perl-Term-Cap": {
+        "epoch": "0",
+        "version": "1.17",
+        "release": "458.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "noarch"
+      },
+      "perl-Socket": {
+        "epoch": "4",
+        "version": "2.032",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "perl-Symbol": {
+        "epoch": "0",
+        "version": "1.08",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267937",
+        "arch": "noarch"
+      },
+      "perl-podlators": {
+        "epoch": "1",
+        "version": "4.14",
+        "release": "458.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "noarch"
+      },
+      "perl-Fcntl": {
+        "epoch": "0",
+        "version": "1.13",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267954",
+        "arch": "x86_64"
+      },
+      "perl-base": {
+        "epoch": "0",
+        "version": "2.27",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267954",
+        "arch": "noarch"
+      },
+      "perl-IO": {
+        "epoch": "0",
+        "version": "1.43",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267954",
+        "arch": "x86_64"
+      },
+      "perl-Pod-Usage": {
+        "epoch": "4",
+        "version": "2.01",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267954",
+        "arch": "noarch"
+      },
+      "perl-File-Basename": {
+        "epoch": "0",
+        "version": "2.85",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267954",
+        "arch": "noarch"
+      },
+      "perl-MIME-Base64": {
+        "epoch": "0",
+        "version": "3.16",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267954",
+        "arch": "x86_64"
+      },
+      "perl-constant": {
+        "epoch": "0",
+        "version": "1.33",
+        "release": "459.amzn2023.0.2",
+        "installdate": "1775267955",
+        "arch": "noarch"
+      },
+      "perl-overload": {
+        "epoch": "0",
+        "version": "1.31",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267955",
+        "arch": "noarch"
+      },
+      "perl-vars": {
+        "epoch": "0",
+        "version": "1.05",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267955",
+        "arch": "noarch"
+      },
+      "perl-DynaLoader": {
+        "epoch": "0",
+        "version": "1.47",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267955",
+        "arch": "x86_64"
+      },
+      "perl-Exporter": {
+        "epoch": "0",
+        "version": "5.79",
+        "release": "520.amzn2023.0.1",
+        "installdate": "1775267955",
+        "arch": "noarch"
+      },
+      "perl-Encode": {
+        "epoch": "4",
+        "version": "3.21",
+        "release": "520.amzn2023.0.1",
+        "installdate": "1775267955",
+        "arch": "x86_64"
+      },
+      "perl-interpreter": {
+        "epoch": "4",
+        "version": "5.32.1",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267955",
+        "arch": "x86_64"
+      },
+      "libpcap": {
+        "epoch": "14",
+        "version": "1.10.1",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267955",
+        "arch": "x86_64"
+      },
+      "gettext": {
+        "epoch": "0",
+        "version": "0.21",
+        "release": "4.amzn2023.0.2",
+        "installdate": "1775267955",
+        "arch": "x86_64"
+      },
+      "mpfr": {
+        "epoch": "0",
+        "version": "4.1.0",
+        "release": "7.amzn2023.0.2",
+        "installdate": "1775267955",
+        "arch": "x86_64"
+      },
+      "boost-thread": {
+        "epoch": "0",
+        "version": "1.75.0",
+        "release": "4.amzn2023.0.4",
+        "installdate": "1775267956",
+        "arch": "x86_64"
+      },
+      "libcomps": {
+        "epoch": "0",
+        "version": "0.1.20",
+        "release": "1.amzn2023",
+        "installdate": "1775267956",
+        "arch": "x86_64"
+      },
+      "nss-softokn-freebl": {
+        "epoch": "0",
+        "version": "3.90.0",
+        "release": "6.amzn2023.0.1",
+        "installdate": "1775267956",
+        "arch": "x86_64"
+      },
+      "chkconfig": {
+        "epoch": "0",
+        "version": "1.15",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267956",
+        "arch": "x86_64"
+      },
+      "keyutils": {
+        "epoch": "0",
+        "version": "1.6.3",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267956",
+        "arch": "x86_64"
+      },
+      "kernel-libbpf": {
+        "epoch": "1",
+        "version": "6.1.166",
+        "release": "197.305.amzn2023",
+        "installdate": "1775267956",
+        "arch": "x86_64"
+      },
+      "unzip": {
+        "epoch": "0",
+        "version": "6.0",
+        "release": "68.amzn2023.0.1",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "libconfig": {
+        "epoch": "0",
+        "version": "1.7.2",
+        "release": "7.amzn2023.0.2",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "info": {
+        "epoch": "0",
+        "version": "6.7",
+        "release": "10.amzn2023.0.2",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "checkpolicy": {
+        "epoch": "0",
+        "version": "3.4",
+        "release": "3.amzn2023.0.2",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "efivar-libs": {
+        "epoch": "0",
+        "version": "38",
+        "release": "2.amzn2023.0.1",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "fstrm": {
+        "epoch": "0",
+        "version": "0.6.1",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "hostname": {
+        "epoch": "0",
+        "version": "3.23",
+        "release": "4.amzn2023.0.3",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "jitterentropy": {
+        "epoch": "0",
+        "version": "3.4.1",
+        "release": "4.amzn2023",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "libargon2": {
+        "epoch": "0",
+        "version": "20171227",
+        "release": "9.amzn2023.0.2",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "libdb": {
+        "epoch": "0",
+        "version": "5.3.28",
+        "release": "49.amzn2023.0.2",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "libev": {
+        "epoch": "0",
+        "version": "4.33",
+        "release": "3.amzn2023.0.2",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "libmaxminddb": {
+        "epoch": "0",
+        "version": "1.5.2",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "libini_config": {
+        "epoch": "0",
+        "version": "1.3.1",
+        "release": "47.amzn2023.0.2",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "libpkgconf": {
+        "epoch": "0",
+        "version": "1.8.0",
+        "release": "4.amzn2023.0.2",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "gawk": {
+        "epoch": "0",
+        "version": "5.1.0",
+        "release": "3.amzn2023.0.3",
+        "installdate": "1775267958",
+        "arch": "x86_64"
+      },
+      "libsss_sudo": {
+        "epoch": "0",
+        "version": "2.9.4",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267958",
+        "arch": "x86_64"
+      },
+      "lm_sensors-libs": {
+        "epoch": "0",
+        "version": "3.6.0",
+        "release": "8.amzn2023.0.3",
+        "installdate": "1775267958",
+        "arch": "x86_64"
+      },
+      "gnupg2-minimal": {
+        "epoch": "0",
+        "version": "2.3.7",
+        "release": "1.amzn2023.0.7",
+        "installdate": "1775267958",
+        "arch": "x86_64"
+      },
+      "numactl-libs": {
+        "epoch": "0",
+        "version": "2.0.14",
+        "release": "3.amzn2023.0.3",
+        "installdate": "1775267958",
+        "arch": "x86_64"
+      },
+      "jq": {
+        "epoch": "0",
+        "version": "1.7.1",
+        "release": "51.amzn2023",
+        "installdate": "1775267958",
+        "arch": "x86_64"
+      },
+      "iproute": {
+        "epoch": "0",
+        "version": "6.10.0",
+        "release": "319.amzn2023.0.1",
+        "installdate": "1775267958",
+        "arch": "x86_64"
+      },
+      "newt": {
+        "epoch": "0",
+        "version": "0.52.21",
+        "release": "9.amzn2023.0.3",
+        "installdate": "1775267958",
+        "arch": "x86_64"
+      },
+      "xxd": {
+        "epoch": "2",
+        "version": "9.1.1591",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267958",
+        "arch": "x86_64"
+      },
+      "xxhash-libs": {
+        "epoch": "0",
+        "version": "0.8.0",
+        "release": "3.amzn2023.0.2",
+        "installdate": "1775267959",
+        "arch": "x86_64"
+      },
+      "dbus-common": {
+        "epoch": "1",
+        "version": "1.12.28",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267959",
+        "arch": "noarch"
+      },
+      "dbus": {
+        "epoch": "1",
+        "version": "1.12.28",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267959",
+        "arch": "x86_64"
+      },
+      "microcode_ctl": {
+        "epoch": "2",
+        "version": "2.1",
+        "release": "53.amzn2023.0.14",
+        "installdate": "1775267959",
+        "arch": "x86_64"
+      },
+      "amd-ucode-firmware": {
+        "epoch": "0",
+        "version": "20210208",
+        "release": "117.amzn2023.0.7",
+        "installdate": "1775267959",
+        "arch": "noarch"
+      },
+      "dnf-data": {
+        "epoch": "0",
+        "version": "4.14.0",
+        "release": "1.amzn2023.0.6",
+        "installdate": "1775267959",
+        "arch": "noarch"
+      },
+      "kbd-misc": {
+        "epoch": "0",
+        "version": "2.4.0",
+        "release": "2.amzn2023.0.3",
+        "installdate": "1775267959",
+        "arch": "noarch"
+      },
+      "python3-setuptools": {
+        "epoch": "0",
+        "version": "59.6.0",
+        "release": "2.amzn2023.0.6",
+        "installdate": "1775267959",
+        "arch": "noarch"
+      },
+      "python3": {
+        "epoch": "0",
+        "version": "3.9.25",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "grubby": {
+        "epoch": "0",
+        "version": "8.40",
+        "release": "73.amzn2023.0.1",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "curl-minimal": {
+        "epoch": "0",
+        "version": "8.17.0",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "libkcapi": {
+        "epoch": "0",
+        "version": "1.4.0",
+        "release": "105.amzn2023.0.1",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "crypto-policies-scripts": {
+        "epoch": "0",
+        "version": "20240828",
+        "release": "2.git626aa59.amzn2023.0.1",
+        "installdate": "1775267960",
+        "arch": "noarch"
+      },
+      "cracklib-dicts": {
+        "epoch": "0",
+        "version": "2.9.6",
+        "release": "27.amzn2023.0.2",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "gzip": {
+        "epoch": "0",
+        "version": "1.12",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "python3-setools": {
+        "epoch": "0",
+        "version": "4.4.1",
+        "release": "1.amzn2023",
+        "installdate": "1775267998",
+        "arch": "x86_64"
+      },
+      "cloud-init": {
+        "epoch": "0",
+        "version": "22.2.2",
+        "release": "1.amzn2023.1.15",
+        "installdate": "1775267999",
+        "arch": "noarch"
+      },
+      "policycoreutils-python-utils": {
+        "epoch": "0",
+        "version": "3.4",
+        "release": "6.amzn2023.0.2",
+        "installdate": "1775267999",
+        "arch": "noarch"
+      },
+      "python3-systemd": {
+        "epoch": "0",
+        "version": "235",
+        "release": "51.amzn2023.0.2",
+        "installdate": "1775268020",
+        "arch": "x86_64"
+      },
+      "dnf-plugins-core": {
+        "epoch": "0",
+        "version": "4.3.0",
+        "release": "13.amzn2023.0.6",
+        "installdate": "1775268020",
+        "arch": "noarch"
+      },
+      "ghc-srpm-macros": {
+        "epoch": "0",
+        "version": "1.5.0",
+        "release": "4.amzn2023.0.2",
+        "installdate": "1775268020",
+        "arch": "noarch"
+      },
+      "go-srpm-macros": {
+        "epoch": "0",
+        "version": "3.8.0",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775268020",
+        "arch": "noarch"
+      },
+      "amazon-rpm-config": {
+        "epoch": "0",
+        "version": "228",
+        "release": "10.amzn2023.0.1",
+        "installdate": "1775268020",
+        "arch": "noarch"
+      },
+      "pkgconf-pkg-config": {
+        "epoch": "0",
+        "version": "1.8.0",
+        "release": "4.amzn2023.0.2",
+        "installdate": "1775268020",
+        "arch": "x86_64"
+      },
+      "bind-libs": {
+        "epoch": "32",
+        "version": "9.18.33",
+        "release": "1.amzn2023.0.5",
+        "installdate": "1775268020",
+        "arch": "x86_64"
+      },
+      "bash-completion": {
+        "epoch": "1",
+        "version": "2.11",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775268021",
+        "arch": "noarch"
+      },
+      "dnf-utils": {
+        "epoch": "0",
+        "version": "4.3.0",
+        "release": "13.amzn2023.0.6",
+        "installdate": "1775268021",
+        "arch": "noarch"
+      },
+      "amazon-ec2-net-utils": {
+        "epoch": "0",
+        "version": "2.7.1",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775268024",
+        "arch": "noarch"
+      },
+      "python3-cryptography": {
+        "epoch": "0",
+        "version": "36.0.1",
+        "release": "1.amzn2023.0.6",
+        "installdate": "1775268032",
+        "arch": "x86_64"
+      },
+      "dnf-plugin-release-notification": {
+        "epoch": "0",
+        "version": "1.3",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775268032",
+        "arch": "noarch"
+      },
+      "yum": {
+        "epoch": "0",
+        "version": "4.14.0",
+        "release": "1.amzn2023.0.6",
+        "installdate": "1775268032",
+        "arch": "noarch"
+      },
+      "sssd-kcm": {
+        "epoch": "0",
+        "version": "2.9.4",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775268033",
+        "arch": "x86_64"
+      },
+      "zram-generator-defaults": {
+        "epoch": "0",
+        "version": "1.1.2",
+        "release": "70.amzn2023.0.1",
+        "installdate": "1775268033",
+        "arch": "noarch"
+      },
+      "rng-tools": {
+        "epoch": "0",
+        "version": "6.17",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775268033",
+        "arch": "x86_64"
+      },
+      "ec2-hibinit-agent": {
+        "epoch": "0",
+        "version": "1.0.10",
+        "release": "2.amzn2023",
+        "installdate": "1775268033",
+        "arch": "noarch"
+      },
+      "sudo": {
+        "epoch": "0",
+        "version": "1.9.15",
+        "release": "1.p5.amzn2023.0.2",
+        "installdate": "1775268033",
+        "arch": "x86_64"
+      },
+      "wget": {
+        "epoch": "0",
+        "version": "1.21.3",
+        "release": "1.amzn2023.0.4",
+        "installdate": "1775268033",
+        "arch": "x86_64"
+      },
+      "lsof": {
+        "epoch": "0",
+        "version": "4.94.0",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775268033",
+        "arch": "x86_64"
+      },
+      "irqbalance": {
+        "epoch": "2",
+        "version": "1.9.0",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775268033",
+        "arch": "x86_64"
+      },
+      "kernel": {
+        "epoch": "1",
+        "version": "6.1.166",
+        "release": "197.305.amzn2023",
+        "installdate": "1775268034",
+        "arch": "x86_64"
+      },
+      "dracut-config-ec2": {
+        "epoch": "0",
+        "version": "3.1",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775268034",
+        "arch": "noarch"
+      },
+      "amazon-ssm-agent": {
+        "epoch": "0",
+        "version": "3.3.4108.0",
+        "release": "1.amzn2023",
+        "installdate": "1775268034",
+        "arch": "x86_64"
+      },
+      "audit": {
+        "epoch": "0",
+        "version": "3.1.5",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775268034",
+        "arch": "x86_64"
+      },
+      "psacct": {
+        "epoch": "0",
+        "version": "6.6.4",
+        "release": "9.amzn2023.0.2",
+        "installdate": "1775268035",
+        "arch": "x86_64"
+      },
+      "cryptsetup": {
+        "epoch": "0",
+        "version": "2.6.1",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775268035",
+        "arch": "x86_64"
+      },
+      "tcpdump": {
+        "epoch": "14",
+        "version": "4.99.1",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775268035",
+        "arch": "x86_64"
+      },
+      "parted": {
+        "epoch": "0",
+        "version": "3.4",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775268035",
+        "arch": "x86_64"
+      },
+      "tcsh": {
+        "epoch": "0",
+        "version": "6.24.14",
+        "release": "1.amzn2023",
+        "installdate": "1775268036",
+        "arch": "x86_64"
+      },
+      "screen": {
+        "epoch": "0",
+        "version": "4.8.0",
+        "release": "5.amzn2023.0.4",
+        "installdate": "1775268036",
+        "arch": "x86_64"
+      },
+      "ntsysv": {
+        "epoch": "0",
+        "version": "1.15",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775268036",
+        "arch": "x86_64"
+      },
+      "ed": {
+        "epoch": "0",
+        "version": "1.14.2",
+        "release": "10.amzn2023.0.2",
+        "installdate": "1775268036",
+        "arch": "x86_64"
+      },
+      "ethtool": {
+        "epoch": "2",
+        "version": "5.15",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775268036",
+        "arch": "x86_64"
+      },
+      "grub2-pc-modules": {
+        "epoch": "1",
+        "version": "2.06",
+        "release": "61.amzn2023.0.21",
+        "installdate": "1775268036",
+        "arch": "noarch"
+      },
+      "crontabs": {
+        "epoch": "0",
+        "version": "1.11",
+        "release": "24.20190603git.amzn2023.0.2",
+        "installdate": "1775268036",
+        "arch": "noarch"
+      },
+      "vim-minimal": {
+        "epoch": "2",
+        "version": "9.1.1591",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775268036",
+        "arch": "x86_64"
+      },
+      "man-pages": {
+        "epoch": "0",
+        "version": "6.04",
+        "release": "3.amzn2023.0.1",
+        "installdate": "1775268037",
+        "arch": "noarch"
+      },
+      "bzip2": {
+        "epoch": "0",
+        "version": "1.0.8",
+        "release": "6.amzn2023.0.2",
+        "installdate": "1775268037",
+        "arch": "x86_64"
+      },
+      "glibc-locale-source": {
+        "epoch": "0",
+        "version": "2.34",
+        "release": "231.amzn2023.0.3",
+        "installdate": "1775268043",
+        "arch": "x86_64"
+      },
+      "time": {
+        "epoch": "0",
+        "version": "1.9",
+        "release": "16.amzn2023.0.2",
+        "installdate": "1775268043",
+        "arch": "x86_64"
+      },
+      "words": {
+        "epoch": "0",
+        "version": "3.0",
+        "release": "37.amzn2023.0.2",
+        "installdate": "1775268043",
+        "arch": "noarch"
+      },
+      "rootfiles": {
+        "epoch": "0",
+        "version": "8.1",
+        "release": "29.amzn2023.0.2",
+        "installdate": "1775268043",
+        "arch": "noarch"
+      },
+      "openssl-fips-provider-latest": {
+        "epoch": "1",
+        "version": "3.5.5",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "hunspell-filesystem": {
+        "epoch": "0",
+        "version": "1.7.0",
+        "release": "9.amzn2023.0.3",
+        "installdate": "1775267925",
+        "arch": "x86_64"
+      },
+      "device-mapper-libs": {
+        "epoch": "0",
+        "version": "1.02.185",
+        "release": "1.amzn2023.0.5",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "quota-nls": {
+        "epoch": "1",
+        "version": "4.06",
+        "release": "4.amzn2023.0.2",
+        "installdate": "1775267925",
+        "arch": "noarch"
+      },
+      "kbd": {
+        "epoch": "0",
+        "version": "2.4.0",
+        "release": "2.amzn2023.0.3",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "perl-srpm-macros": {
+        "epoch": "0",
+        "version": "1",
+        "release": "39.amzn2023.0.2",
+        "installdate": "1775267925",
+        "arch": "noarch"
+      },
+      "libmount": {
+        "epoch": "0",
+        "version": "2.37.4",
+        "release": "1.amzn2023.0.4",
+        "installdate": "1775267961",
+        "arch": "x86_64"
+      },
+      "ncurses-base": {
+        "epoch": "0",
+        "version": "6.6",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267925",
+        "arch": "noarch"
+      },
+      "libblkid": {
+        "epoch": "0",
+        "version": "2.37.4",
+        "release": "1.amzn2023.0.4",
+        "installdate": "1775267961",
+        "arch": "x86_64"
+      },
+      "bash": {
+        "epoch": "0",
+        "version": "5.2.15",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267925",
+        "arch": "x86_64"
+      },
+      "rpm-libs": {
+        "epoch": "0",
+        "version": "4.16.1.3",
+        "release": "29.amzn2023.0.6",
+        "installdate": "1775267962",
+        "arch": "x86_64"
+      },
+      "basesystem": {
+        "epoch": "0",
+        "version": "11",
+        "release": "11.amzn2023.0.2",
+        "installdate": "1775267925",
+        "arch": "noarch"
+      },
+      "systemd-networkd": {
+        "epoch": "0",
+        "version": "252.23",
+        "release": "11.amzn2023",
+        "installdate": "1775267962",
+        "arch": "x86_64"
+      },
+      "glibc-common": {
+        "epoch": "0",
+        "version": "2.34",
+        "release": "231.amzn2023.0.3",
+        "installdate": "1775267926",
+        "arch": "x86_64"
+      },
+      "dracut": {
+        "epoch": "0",
+        "version": "102",
+        "release": "3.amzn2023.0.2",
+        "installdate": "1775267963",
+        "arch": "x86_64"
+      },
+      "libuuid": {
+        "epoch": "0",
+        "version": "2.37.4",
+        "release": "1.amzn2023.0.4",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "grub2-tools": {
+        "epoch": "1",
+        "version": "2.06",
+        "release": "61.amzn2023.0.21",
+        "installdate": "1775267966",
+        "arch": "x86_64"
+      },
+      "systemd-libs": {
+        "epoch": "0",
+        "version": "252.23",
+        "release": "11.amzn2023",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "rpm-plugin-selinux": {
+        "epoch": "0",
+        "version": "4.16.1.3",
+        "release": "29.amzn2023.0.6",
+        "installdate": "1775267967",
+        "arch": "x86_64"
+      },
+      "elfutils-libelf": {
+        "epoch": "0",
+        "version": "0.188",
+        "release": "3.amzn2023.0.3",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "python3-distro": {
+        "epoch": "0",
+        "version": "1.5.0",
+        "release": "5.amzn2023.0.2",
+        "installdate": "1775267993",
+        "arch": "noarch"
+      },
+      "pcre2": {
+        "epoch": "0",
+        "version": "10.40",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "python3-dbus": {
+        "epoch": "0",
+        "version": "1.2.18",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267993",
+        "arch": "x86_64"
+      },
+      "lua-libs": {
+        "epoch": "0",
+        "version": "5.4.4",
+        "release": "3.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "gnutls": {
+        "epoch": "0",
+        "version": "3.8.3",
+        "release": "8.amzn2023.0.2",
+        "installdate": "1775267994",
+        "arch": "x86_64"
+      },
+      "keyutils-libs": {
+        "epoch": "0",
+        "version": "1.6.3",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "libnfsidmap": {
+        "epoch": "1",
+        "version": "2.5.4",
+        "release": "2.rc3.amzn2023.0.3",
+        "installdate": "1775267994",
+        "arch": "x86_64"
+      },
+      "audit-libs": {
+        "epoch": "0",
+        "version": "3.1.5",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "python3-ruamel-yaml-clib": {
+        "epoch": "0",
+        "version": "0.1.2",
+        "release": "6.amzn2023.0.2",
+        "installdate": "1775267994",
+        "arch": "x86_64"
+      },
+      "findutils": {
+        "epoch": "1",
+        "version": "4.8.0",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "libuser": {
+        "epoch": "0",
+        "version": "0.63",
+        "release": "4.amzn2023.0.2",
+        "installdate": "1775267995",
+        "arch": "x86_64"
+      },
+      "nss-util": {
+        "epoch": "0",
+        "version": "3.90.0",
+        "release": "6.amzn2023.0.1",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "python3-configobj": {
+        "epoch": "0",
+        "version": "5.0.6",
+        "release": "23.amzn2023.0.3",
+        "installdate": "1775267995",
+        "arch": "noarch"
+      },
+      "json-c": {
+        "epoch": "0",
+        "version": "0.14",
+        "release": "8.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "libdnf": {
+        "epoch": "0",
+        "version": "0.69.0",
+        "release": "8.amzn2023.0.6",
+        "installdate": "1775267995",
+        "arch": "x86_64"
+      },
+      "libsmartcols": {
+        "epoch": "0",
+        "version": "2.37.4",
+        "release": "1.amzn2023.0.4",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "gssproxy": {
+        "epoch": "0",
+        "version": "0.9.2",
+        "release": "6.amzn2023.0.1",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "dbus-libs": {
+        "epoch": "1",
+        "version": "1.12.28",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "rpm-build-libs": {
+        "epoch": "0",
+        "version": "4.16.1.3",
+        "release": "29.amzn2023.0.6",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "boost-system": {
+        "epoch": "0",
+        "version": "1.75.0",
+        "release": "4.amzn2023.0.4",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "libevent": {
+        "epoch": "0",
+        "version": "2.1.12",
+        "release": "3.amzn2023.0.3",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "libgomp": {
+        "epoch": "0",
+        "version": "14.2.1",
+        "release": "7.amzn2023.0.2",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "zram-generator": {
+        "epoch": "0",
+        "version": "1.1.2",
+        "release": "70.amzn2023.0.1",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "lz4-libs": {
+        "epoch": "0",
+        "version": "1.9.4",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267927",
+        "arch": "x86_64"
+      },
+      "nss": {
+        "epoch": "0",
+        "version": "3.90.0",
+        "release": "6.amzn2023.0.1",
+        "installdate": "1775267996",
+        "arch": "x86_64"
+      },
+      "libselinux-utils": {
+        "epoch": "0",
+        "version": "3.4",
+        "release": "5.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "efi-srpm-macros": {
+        "epoch": "0",
+        "version": "5",
+        "release": "4.amzn2023.0.5",
+        "installdate": "1775267997",
+        "arch": "noarch"
+      },
+      "e2fsprogs-libs": {
+        "epoch": "0",
+        "version": "1.46.5",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "chrony": {
+        "epoch": "0",
+        "version": "4.3",
+        "release": "1.amzn2023.0.6",
+        "installdate": "1775267997",
+        "arch": "x86_64"
+      },
+      "fuse-libs": {
+        "epoch": "0",
+        "version": "2.9.9",
+        "release": "13.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-awscrt": {
+        "epoch": "0",
+        "version": "0.31.1",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267997",
+        "arch": "x86_64"
+      },
+      "libcollection": {
+        "epoch": "0",
+        "version": "0.7.0",
+        "release": "47.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-jmespath": {
+        "epoch": "0",
+        "version": "0.10.0",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267997",
+        "arch": "noarch"
+      },
+      "libnl3": {
+        "epoch": "0",
+        "version": "3.5.0",
+        "release": "6.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-dnf": {
+        "epoch": "0",
+        "version": "4.14.0",
+        "release": "1.amzn2023.0.6",
+        "installdate": "1775267998",
+        "arch": "noarch"
+      },
+      "p11-kit-trust": {
+        "epoch": "0",
+        "version": "0.24.1",
+        "release": "2.amzn2023.0.3",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-markupsafe": {
+        "epoch": "0",
+        "version": "1.1.1",
+        "release": "10.amzn2023.0.2",
+        "installdate": "1775267998",
+        "arch": "x86_64"
+      },
+      "pciutils-libs": {
+        "epoch": "0",
+        "version": "3.7.0",
+        "release": "3.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "x86_64"
+      },
+      "python3-pycparser": {
+        "epoch": "0",
+        "version": "2.20",
+        "release": "3.amzn2023.0.2",
+        "installdate": "1775267998",
+        "arch": "noarch"
+      },
+      "perl-if": {
+        "epoch": "0",
+        "version": "0.60.800",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267937",
+        "arch": "noarch"
+      },
+      "python3-jsonschema": {
+        "epoch": "0",
+        "version": "3.2.0",
+        "release": "9.amzn2023.0.3",
+        "installdate": "1775267998",
+        "arch": "noarch"
+      },
+      "perl-Class-Struct": {
+        "epoch": "0",
+        "version": "0.66",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267937",
+        "arch": "noarch"
+      },
+      "python3-requests": {
+        "epoch": "0",
+        "version": "2.25.1",
+        "release": "1.amzn2023.0.6",
+        "installdate": "1775267998",
+        "arch": "noarch"
+      },
+      "perl-HTTP-Tiny": {
+        "epoch": "0",
+        "version": "0.078",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267937",
+        "arch": "noarch"
+      },
+      "python3-pyyaml": {
+        "epoch": "0",
+        "version": "5.4.1",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267998",
+        "arch": "x86_64"
+      },
+      "perl-Pod-Simple": {
+        "epoch": "1",
+        "version": "3.42",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267937",
+        "arch": "noarch"
+      },
+      "cloud-init-cfg-ec2": {
+        "epoch": "0",
+        "version": "22.2.2",
+        "release": "1.amzn2023.1.15",
+        "installdate": "1775267999",
+        "arch": "noarch"
+      },
+      "perl-File-stat": {
+        "epoch": "0",
+        "version": "1.09",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267937",
+        "arch": "noarch"
+      },
+      "python3-dnf-plugins-core": {
+        "epoch": "0",
+        "version": "4.3.0",
+        "release": "13.amzn2023.0.6",
+        "installdate": "1775268020",
+        "arch": "noarch"
+      },
+      "perl-Text-ParseWords": {
+        "epoch": "0",
+        "version": "3.30",
+        "release": "458.amzn2023.0.2",
+        "installdate": "1775267954",
+        "arch": "noarch"
+      },
+      "fonts-srpm-macros": {
+        "epoch": "1",
+        "version": "2.0.5",
+        "release": "12.amzn2023.0.2",
+        "installdate": "1775268020",
+        "arch": "noarch"
+      },
+      "perl-overloading": {
+        "epoch": "0",
+        "version": "0.02",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267954",
+        "arch": "noarch"
+      },
+      "pkgconf": {
+        "epoch": "0",
+        "version": "1.8.0",
+        "release": "4.amzn2023.0.2",
+        "installdate": "1775268020",
+        "arch": "x86_64"
+      },
+      "perl-Getopt-Std": {
+        "epoch": "0",
+        "version": "1.12",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1775267954",
+        "arch": "noarch"
+      },
+      "bind-utils": {
+        "epoch": "32",
+        "version": "9.18.33",
+        "release": "1.amzn2023.0.5",
+        "installdate": "1775268020",
+        "arch": "x86_64"
+      },
+      "perl-Storable": {
+        "epoch": "1",
+        "version": "3.21",
+        "release": "458.amzn2023.0.2",
+        "installdate": "1775267955",
+        "arch": "x86_64"
+      },
+      "ec2-instance-connect": {
+        "epoch": "0",
+        "version": "1.1",
+        "release": "19.amzn2023",
+        "installdate": "1775268024",
+        "arch": "noarch"
+      },
+      "perl-Getopt-Long": {
+        "epoch": "1",
+        "version": "2.58",
+        "release": "521.amzn2023.0.1",
+        "installdate": "1775267955",
+        "arch": "noarch"
+      },
+      "aws-cfn-bootstrap": {
+        "epoch": "0",
+        "version": "2.0",
+        "release": "38.amzn2023",
+        "installdate": "1775268032",
+        "arch": "noarch"
+      },
+      "perl-PathTools": {
+        "epoch": "0",
+        "version": "3.78",
+        "release": "459.amzn2023.0.2",
+        "installdate": "1775267955",
+        "arch": "x86_64"
+      },
+      "systemtap-runtime": {
+        "epoch": "0",
+        "version": "5.4",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775268033",
+        "arch": "x86_64"
+      },
+      "libibverbs": {
+        "epoch": "0",
+        "version": "48.0",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267955",
+        "arch": "x86_64"
+      },
+      "amazon-linux-sb-keys": {
+        "epoch": "0",
+        "version": "2023.1",
+        "release": "1.amzn2023.0.5",
+        "installdate": "1775268033",
+        "arch": "noarch"
+      },
+      "zstd": {
+        "epoch": "0",
+        "version": "1.5.5",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267955",
+        "arch": "x86_64"
+      },
+      "passwd": {
+        "epoch": "0",
+        "version": "0.80",
+        "release": "10.amzn2023.0.2",
+        "installdate": "1775268033",
+        "arch": "x86_64"
+      },
+      "libgcrypt": {
+        "epoch": "0",
+        "version": "1.10.2",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267956",
+        "arch": "x86_64"
+      },
+      "xfsdump": {
+        "epoch": "0",
+        "version": "3.1.11",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775268033",
+        "arch": "x86_64"
+      },
+      "nss-softokn": {
+        "epoch": "0",
+        "version": "3.90.0",
+        "release": "6.amzn2023.0.1",
+        "installdate": "1775267956",
+        "arch": "x86_64"
+      },
+      "grub2-efi-x64-ec2": {
+        "epoch": "1",
+        "version": "2.06",
+        "release": "61.amzn2023.0.21",
+        "installdate": "1775268033",
+        "arch": "x86_64"
+      },
+      "dwz": {
+        "epoch": "0",
+        "version": "0.16",
+        "release": "2.amzn2023.0.1",
+        "installdate": "1775267956",
+        "arch": "x86_64"
+      },
+      "dracut-config-generic": {
+        "epoch": "0",
+        "version": "102",
+        "release": "3.amzn2023.0.2",
+        "installdate": "1775268034",
+        "arch": "x86_64"
+      },
+      "zip": {
+        "epoch": "0",
+        "version": "3.0",
+        "release": "28.amzn2023.0.2",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "iputils": {
+        "epoch": "0",
+        "version": "20210202",
+        "release": "2.amzn2023.0.4",
+        "installdate": "1775268035",
+        "arch": "x86_64"
+      },
+      "c-ares": {
+        "epoch": "0",
+        "version": "1.19.1",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "rsync": {
+        "epoch": "0",
+        "version": "3.4.0",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775268035",
+        "arch": "x86_64"
+      },
+      "efivar": {
+        "epoch": "0",
+        "version": "38",
+        "release": "2.amzn2023.0.1",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "man-db": {
+        "epoch": "0",
+        "version": "2.9.3",
+        "release": "3.amzn2023.0.3",
+        "installdate": "1775268036",
+        "arch": "x86_64"
+      },
+      "inih": {
+        "epoch": "0",
+        "version": "58",
+        "release": "2.amzn2023.0.1",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "strace": {
+        "epoch": "0",
+        "version": "6.12",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775268036",
+        "arch": "x86_64"
+      },
+      "libcbor": {
+        "epoch": "0",
+        "version": "0.7.0",
+        "release": "3.amzn2023.0.2",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "kernel-tools": {
+        "epoch": "1",
+        "version": "6.1.166",
+        "release": "197.305.amzn2023",
+        "installdate": "1775268036",
+        "arch": "x86_64"
+      },
+      "libverto-libev": {
+        "epoch": "0",
+        "version": "0.3.2",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "nano": {
+        "epoch": "0",
+        "version": "8.3",
+        "release": "1.amzn2023",
+        "installdate": "1775268036",
+        "arch": "x86_64"
+      },
+      "libpipeline": {
+        "epoch": "0",
+        "version": "1.5.3",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775267957",
+        "arch": "x86_64"
+      },
+      "acl": {
+        "epoch": "0",
+        "version": "2.3.1",
+        "release": "2.amzn2023.0.2",
+        "installdate": "1775268036",
+        "arch": "x86_64"
+      },
+      "libsss_nss_idmap": {
+        "epoch": "0",
+        "version": "2.9.4",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267958",
+        "arch": "x86_64"
+      },
+      "dosfstools": {
+        "epoch": "0",
+        "version": "4.2",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775268037",
+        "arch": "x86_64"
+      },
+      "npth": {
+        "epoch": "0",
+        "version": "1.6",
+        "release": "6.amzn2023.0.2",
+        "installdate": "1775267958",
+        "arch": "x86_64"
+      },
+      "traceroute": {
+        "epoch": "3",
+        "version": "2.1.3",
+        "release": "1.amzn2023",
+        "installdate": "1775268043",
+        "arch": "x86_64"
+      },
+      "oniguruma": {
+        "epoch": "0",
+        "version": "6.9.7.1",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267958",
+        "arch": "x86_64"
+      },
+      "slang": {
+        "epoch": "0",
+        "version": "2.3.2",
+        "release": "9.amzn2023.0.3",
+        "installdate": "1775267958",
+        "arch": "x86_64"
+      },
+      "vim-common": {
+        "epoch": "2",
+        "version": "9.1.1591",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1775267959",
+        "arch": "x86_64"
+      },
+      "dbus-broker": {
+        "epoch": "0",
+        "version": "32",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1775267959",
+        "arch": "x86_64"
+      },
+      "linux-firmware-whence": {
+        "epoch": "0",
+        "version": "20210208",
+        "release": "117.amzn2023.0.7",
+        "installdate": "1775267959",
+        "arch": "noarch"
+      },
+      "kernel-srpm-macros": {
+        "epoch": "0",
+        "version": "1.0",
+        "release": "14.amzn2023.0.3",
+        "installdate": "1775267959",
+        "arch": "noarch"
+      },
+      "python3-libs": {
+        "epoch": "0",
+        "version": "3.9.25",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "libarchive": {
+        "epoch": "0",
+        "version": "3.7.4",
+        "release": "2.amzn2023.0.4",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "libkcapi-hmaccalc": {
+        "epoch": "0",
+        "version": "1.4.0",
+        "release": "105.amzn2023.0.1",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "cracklib": {
+        "epoch": "0",
+        "version": "2.9.6",
+        "release": "27.amzn2023.0.2",
+        "installdate": "1775267960",
+        "arch": "x86_64"
+      },
+      "gpg-pubkey": {
+        "epoch": "0",
+        "version": "d832c631",
+        "release": "6515c85e",
+        "installdate": "1775268131",
+        "arch": "(none)"
+      },
+      "git-core": {
+        "epoch": "0",
+        "version": "2.50.1",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1776052865",
+        "arch": "x86_64"
+      },
+      "git-core-doc": {
+        "epoch": "0",
+        "version": "2.50.1",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1776052866",
+        "arch": "noarch"
+      },
+      "perl-lib": {
+        "epoch": "0",
+        "version": "0.65",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1776052866",
+        "arch": "x86_64"
+      },
+      "perl-TermReadKey": {
+        "epoch": "0",
+        "version": "2.38",
+        "release": "9.amzn2023.0.2",
+        "installdate": "1776052866",
+        "arch": "x86_64"
+      },
+      "perl-File-Find": {
+        "epoch": "0",
+        "version": "1.37",
+        "release": "477.amzn2023.0.7",
+        "installdate": "1776052866",
+        "arch": "noarch"
+      },
+      "perl-Error": {
+        "epoch": "1",
+        "version": "0.17030",
+        "release": "2.amzn2023.0.1",
+        "installdate": "1776052866",
+        "arch": "noarch"
+      },
+      "perl-Git": {
+        "epoch": "0",
+        "version": "2.50.1",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1776052866",
+        "arch": "noarch"
+      },
+      "git": {
+        "epoch": "0",
+        "version": "2.50.1",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1776052866",
+        "arch": "x86_64"
+      },
+      "apr": {
+        "epoch": "0",
+        "version": "1.7.5",
+        "release": "1.amzn2023.0.4",
+        "installdate": "1776052869",
+        "arch": "x86_64"
+      },
+      "apr-util-lmdb": {
+        "epoch": "0",
+        "version": "1.6.3",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1776052869",
+        "arch": "x86_64"
+      },
+      "apr-util-openssl": {
+        "epoch": "0",
+        "version": "1.6.3",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1776052869",
+        "arch": "x86_64"
+      },
+      "apr-util": {
+        "epoch": "0",
+        "version": "1.6.3",
+        "release": "1.amzn2023.0.2",
+        "installdate": "1776052869",
+        "arch": "x86_64"
+      },
+      "mailcap": {
+        "epoch": "0",
+        "version": "2.1.49",
+        "release": "3.amzn2023.0.3",
+        "installdate": "1776052869",
+        "arch": "noarch"
+      },
+      "httpd-tools": {
+        "epoch": "0",
+        "version": "2.4.66",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1776052869",
+        "arch": "x86_64"
+      },
+      "libbrotli": {
+        "epoch": "0",
+        "version": "1.0.9",
+        "release": "4.amzn2023.0.2",
+        "installdate": "1776052869",
+        "arch": "x86_64"
+      },
+      "httpd-filesystem": {
+        "epoch": "0",
+        "version": "2.4.66",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1776052869",
+        "arch": "noarch"
+      },
+      "httpd-core": {
+        "epoch": "0",
+        "version": "2.4.66",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1776052870",
+        "arch": "x86_64"
+      },
+      "mod_http2": {
+        "epoch": "0",
+        "version": "2.0.27",
+        "release": "1.amzn2023.0.3",
+        "installdate": "1776052870",
+        "arch": "x86_64"
+      },
+      "mod_lua": {
+        "epoch": "0",
+        "version": "2.4.66",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1776052870",
+        "arch": "x86_64"
+      },
+      "generic-logos-httpd": {
+        "epoch": "0",
+        "version": "18.0.0",
+        "release": "12.amzn2023.0.3",
+        "installdate": "1776052870",
+        "arch": "noarch"
+      },
+      "httpd": {
+        "epoch": "0",
+        "version": "2.4.66",
+        "release": "1.amzn2023.0.1",
+        "installdate": "1776052870",
+        "arch": "x86_64"
+      },
+      "chef-workstation": {
+        "epoch": "0",
+        "version": "25.13.7",
+        "release": "1.amazon2023",
+        "installdate": "1776053368",
+        "arch": "x86_64"
+      }
+    },
+    "root_group": "root",
+    "shells": [
+      "/bin/sh",
+      "/bin/bash",
+      "/usr/bin/sh",
+      "/usr/bin/bash",
+      "/bin/csh",
+      "/bin/tcsh",
+      "/usr/bin/csh",
+      "/usr/bin/tcsh"
+    ],
+    "sysconf": {
+      "LINK_MAX": 2147483647,
+      "_POSIX_LINK_MAX": 2147483647,
+      "MAX_CANON": 255,
+      "_POSIX_MAX_CANON": 255,
+      "MAX_INPUT": 255,
+      "_POSIX_MAX_INPUT": 255,
+      "NAME_MAX": 255,
+      "_POSIX_NAME_MAX": 255,
+      "PATH_MAX": 4096,
+      "_POSIX_PATH_MAX": 4096,
+      "PIPE_BUF": 4096,
+      "_POSIX_PIPE_BUF": 4096,
+      "SOCK_MAXBUF": null,
+      "_POSIX_ASYNC_IO": null,
+      "_POSIX_CHOWN_RESTRICTED": 1,
+      "_POSIX_NO_TRUNC": 1,
+      "_POSIX_PRIO_IO": null,
+      "_POSIX_SYNC_IO": null,
+      "_POSIX_VDISABLE": 0,
+      "ARG_MAX": 2097152,
+      "ATEXIT_MAX": 2147483647,
+      "CHAR_BIT": 8,
+      "CHAR_MAX": 127,
+      "CHAR_MIN": -128,
+      "CHILD_MAX": null,
+      "CLK_TCK": 100,
+      "INT_MAX": 2147483647,
+      "INT_MIN": -2147483648,
+      "IOV_MAX": 1024,
+      "LOGNAME_MAX": 256,
+      "LONG_BIT": 64,
+      "MB_LEN_MAX": 16,
+      "NGROUPS_MAX": 65536,
+      "NL_ARGMAX": 4096,
+      "NL_LANGMAX": 2048,
+      "NL_MSGMAX": 2147483647,
+      "NL_NMAX": 2147483647,
+      "NL_SETMAX": 2147483647,
+      "NL_TEXTMAX": 2147483647,
+      "NSS_BUFLEN_GROUP": 1024,
+      "NSS_BUFLEN_PASSWD": 1024,
+      "NZERO": 20,
+      "OPEN_MAX": 65535,
+      "PAGESIZE": 4096,
+      "PAGE_SIZE": 4096,
+      "PASS_MAX": 8192,
+      "PTHREAD_DESTRUCTOR_ITERATIONS": 4,
+      "PTHREAD_KEYS_MAX": 1024,
+      "PTHREAD_STACK_MIN": 16384,
+      "PTHREAD_THREADS_MAX": null,
+      "SCHAR_MAX": 127,
+      "SCHAR_MIN": -128,
+      "SHRT_MAX": 32767,
+      "SHRT_MIN": -32768,
+      "SSIZE_MAX": 32767,
+      "TTY_NAME_MAX": 32,
+      "TZNAME_MAX": null,
+      "UCHAR_MAX": 255,
+      "UINT_MAX": 4294967295,
+      "UIO_MAXIOV": 1024,
+      "ULONG_MAX": 18446744073709551615,
+      "USHRT_MAX": 65535,
+      "WORD_BIT": 32,
+      "_AVPHYS_PAGES": 110749,
+      "_NPROCESSORS_CONF": 1,
+      "_NPROCESSORS_ONLN": 1,
+      "_PHYS_PAGES": 246103,
+      "_POSIX_ARG_MAX": 2097152,
+      "_POSIX_ASYNCHRONOUS_IO": 200809,
+      "_POSIX_CHILD_MAX": null,
+      "_POSIX_FSYNC": 200809,
+      "_POSIX_JOB_CONTROL": 1,
+      "_POSIX_MAPPED_FILES": 200809,
+      "_POSIX_MEMLOCK": 200809,
+      "_POSIX_MEMLOCK_RANGE": 200809,
+      "_POSIX_MEMORY_PROTECTION": 200809,
+      "_POSIX_MESSAGE_PASSING": 200809,
+      "_POSIX_NGROUPS_MAX": 65536,
+      "_POSIX_OPEN_MAX": 65535,
+      "_POSIX_PII": null,
+      "_POSIX_PII_INTERNET": null,
+      "_POSIX_PII_INTERNET_DGRAM": null,
+      "_POSIX_PII_INTERNET_STREAM": null,
+      "_POSIX_PII_OSI": null,
+      "_POSIX_PII_OSI_CLTS": null,
+      "_POSIX_PII_OSI_COTS": null,
+      "_POSIX_PII_OSI_M": null,
+      "_POSIX_PII_SOCKET": null,
+      "_POSIX_PII_XTI": null,
+      "_POSIX_POLL": null,
+      "_POSIX_PRIORITIZED_IO": 200809,
+      "_POSIX_PRIORITY_SCHEDULING": 200809,
+      "_POSIX_REALTIME_SIGNALS": 200809,
+      "_POSIX_SAVED_IDS": 1,
+      "_POSIX_SELECT": null,
+      "_POSIX_SEMAPHORES": 200809,
+      "_POSIX_SHARED_MEMORY_OBJECTS": 200809,
+      "_POSIX_SSIZE_MAX": 32767,
+      "_POSIX_STREAM_MAX": 16,
+      "_POSIX_SYNCHRONIZED_IO": 200809,
+      "_POSIX_THREADS": 200809,
+      "_POSIX_THREAD_ATTR_STACKADDR": 200809,
+      "_POSIX_THREAD_ATTR_STACKSIZE": 200809,
+      "_POSIX_THREAD_PRIORITY_SCHEDULING": 200809,
+      "_POSIX_THREAD_PRIO_INHERIT": 200809,
+      "_POSIX_THREAD_PRIO_PROTECT": 200809,
+      "_POSIX_THREAD_ROBUST_PRIO_INHERIT": null,
+      "_POSIX_THREAD_ROBUST_PRIO_PROTECT": null,
+      "_POSIX_THREAD_PROCESS_SHARED": 200809,
+      "_POSIX_THREAD_SAFE_FUNCTIONS": 200809,
+      "_POSIX_TIMERS": 200809,
+      "TIMER_MAX": null,
+      "_POSIX_TZNAME_MAX": null,
+      "_POSIX_VERSION": 200809,
+      "_T_IOV_MAX": null,
+      "_XOPEN_CRYPT": null,
+      "_XOPEN_ENH_I18N": 1,
+      "_XOPEN_LEGACY": 1,
+      "_XOPEN_REALTIME": 1,
+      "_XOPEN_REALTIME_THREADS": 1,
+      "_XOPEN_SHM": 1,
+      "_XOPEN_UNIX": 1,
+      "_XOPEN_VERSION": 700,
+      "_XOPEN_XCU_VERSION": 4,
+      "_XOPEN_XPG2": 1,
+      "_XOPEN_XPG3": 1,
+      "_XOPEN_XPG4": 1,
+      "BC_BASE_MAX": 99,
+      "BC_DIM_MAX": 2048,
+      "BC_SCALE_MAX": 99,
+      "BC_STRING_MAX": 1000,
+      "CHARCLASS_NAME_MAX": 2048,
+      "COLL_WEIGHTS_MAX": 255,
+      "EQUIV_CLASS_MAX": null,
+      "EXPR_NEST_MAX": 32,
+      "LINE_MAX": 2048,
+      "POSIX2_BC_BASE_MAX": 99,
+      "POSIX2_BC_DIM_MAX": 2048,
+      "POSIX2_BC_SCALE_MAX": 99,
+      "POSIX2_BC_STRING_MAX": 1000,
+      "POSIX2_CHAR_TERM": 200809,
+      "POSIX2_COLL_WEIGHTS_MAX": 255,
+      "POSIX2_C_BIND": 200809,
+      "POSIX2_C_DEV": 200809,
+      "POSIX2_C_VERSION": 200809,
+      "POSIX2_EXPR_NEST_MAX": 32,
+      "POSIX2_FORT_DEV": null,
+      "POSIX2_FORT_RUN": null,
+      "_POSIX2_LINE_MAX": 2048,
+      "POSIX2_LINE_MAX": 2048,
+      "POSIX2_LOCALEDEF": 200809,
+      "POSIX2_RE_DUP_MAX": 32767,
+      "POSIX2_SW_DEV": 200809,
+      "POSIX2_UPE": null,
+      "POSIX2_VERSION": 200809,
+      "RE_DUP_MAX": 32767,
+      "PATH": "/usr/bin",
+      "CS_PATH": "/usr/bin",
+      "LFS_CFLAGS": null,
+      "LFS_LDFLAGS": null,
+      "LFS_LIBS": null,
+      "LFS_LINTFLAGS": null,
+      "LFS64_CFLAGS": "-D_LARGEFILE64_SOURCE",
+      "LFS64_LDFLAGS": null,
+      "LFS64_LIBS": null,
+      "LFS64_LINTFLAGS": "-D_LARGEFILE64_SOURCE",
+      "_XBS5_WIDTH_RESTRICTED_ENVS": "XBS5_LP64_OFF64",
+      "XBS5_WIDTH_RESTRICTED_ENVS": "XBS5_LP64_OFF64",
+      "_XBS5_ILP32_OFF32": null,
+      "XBS5_ILP32_OFF32_CFLAGS": null,
+      "XBS5_ILP32_OFF32_LDFLAGS": null,
+      "XBS5_ILP32_OFF32_LIBS": null,
+      "XBS5_ILP32_OFF32_LINTFLAGS": null,
+      "_XBS5_ILP32_OFFBIG": null,
+      "XBS5_ILP32_OFFBIG_CFLAGS": null,
+      "XBS5_ILP32_OFFBIG_LDFLAGS": null,
+      "XBS5_ILP32_OFFBIG_LIBS": null,
+      "XBS5_ILP32_OFFBIG_LINTFLAGS": null,
+      "_XBS5_LP64_OFF64": 1,
+      "XBS5_LP64_OFF64_CFLAGS": "-m64",
+      "XBS5_LP64_OFF64_LDFLAGS": "-m64",
+      "XBS5_LP64_OFF64_LIBS": null,
+      "XBS5_LP64_OFF64_LINTFLAGS": null,
+      "_XBS5_LPBIG_OFFBIG": null,
+      "XBS5_LPBIG_OFFBIG_CFLAGS": null,
+      "XBS5_LPBIG_OFFBIG_LDFLAGS": null,
+      "XBS5_LPBIG_OFFBIG_LIBS": null,
+      "XBS5_LPBIG_OFFBIG_LINTFLAGS": null,
+      "_POSIX_V6_ILP32_OFF32": null,
+      "POSIX_V6_ILP32_OFF32_CFLAGS": null,
+      "POSIX_V6_ILP32_OFF32_LDFLAGS": null,
+      "POSIX_V6_ILP32_OFF32_LIBS": null,
+      "POSIX_V6_ILP32_OFF32_LINTFLAGS": null,
+      "_POSIX_V6_WIDTH_RESTRICTED_ENVS": "POSIX_V6_LP64_OFF64",
+      "POSIX_V6_WIDTH_RESTRICTED_ENVS": "POSIX_V6_LP64_OFF64",
+      "_POSIX_V6_ILP32_OFFBIG": null,
+      "POSIX_V6_ILP32_OFFBIG_CFLAGS": null,
+      "POSIX_V6_ILP32_OFFBIG_LDFLAGS": null,
+      "POSIX_V6_ILP32_OFFBIG_LIBS": null,
+      "POSIX_V6_ILP32_OFFBIG_LINTFLAGS": null,
+      "_POSIX_V6_LP64_OFF64": 1,
+      "POSIX_V6_LP64_OFF64_CFLAGS": "-m64",
+      "POSIX_V6_LP64_OFF64_LDFLAGS": "-m64",
+      "POSIX_V6_LP64_OFF64_LIBS": null,
+      "POSIX_V6_LP64_OFF64_LINTFLAGS": null,
+      "_POSIX_V6_LPBIG_OFFBIG": null,
+      "POSIX_V6_LPBIG_OFFBIG_CFLAGS": null,
+      "POSIX_V6_LPBIG_OFFBIG_LDFLAGS": null,
+      "POSIX_V6_LPBIG_OFFBIG_LIBS": null,
+      "POSIX_V6_LPBIG_OFFBIG_LINTFLAGS": null,
+      "_POSIX_V7_ILP32_OFF32": null,
+      "POSIX_V7_ILP32_OFF32_CFLAGS": null,
+      "POSIX_V7_ILP32_OFF32_LDFLAGS": null,
+      "POSIX_V7_ILP32_OFF32_LIBS": null,
+      "POSIX_V7_ILP32_OFF32_LINTFLAGS": null,
+      "_POSIX_V7_WIDTH_RESTRICTED_ENVS": "POSIX_V7_LP64_OFF64",
+      "POSIX_V7_WIDTH_RESTRICTED_ENVS": "POSIX_V7_LP64_OFF64",
+      "_POSIX_V7_ILP32_OFFBIG": null,
+      "POSIX_V7_ILP32_OFFBIG_CFLAGS": null,
+      "POSIX_V7_ILP32_OFFBIG_LDFLAGS": null,
+      "POSIX_V7_ILP32_OFFBIG_LIBS": null,
+      "POSIX_V7_ILP32_OFFBIG_LINTFLAGS": null,
+      "_POSIX_V7_LP64_OFF64": 1,
+      "POSIX_V7_LP64_OFF64_CFLAGS": "-m64",
+      "POSIX_V7_LP64_OFF64_LDFLAGS": "-m64",
+      "POSIX_V7_LP64_OFF64_LIBS": null,
+      "POSIX_V7_LP64_OFF64_LINTFLAGS": null,
+      "_POSIX_V7_LPBIG_OFFBIG": null,
+      "POSIX_V7_LPBIG_OFFBIG_CFLAGS": null,
+      "POSIX_V7_LPBIG_OFFBIG_LDFLAGS": null,
+      "POSIX_V7_LPBIG_OFFBIG_LIBS": null,
+      "POSIX_V7_LPBIG_OFFBIG_LINTFLAGS": null,
+      "_POSIX_ADVISORY_INFO": 200809,
+      "_POSIX_BARRIERS": 200809,
+      "_POSIX_BASE": null,
+      "_POSIX_C_LANG_SUPPORT": null,
+      "_POSIX_C_LANG_SUPPORT_R": null,
+      "_POSIX_CLOCK_SELECTION": 200809,
+      "_POSIX_CPUTIME": 200809,
+      "_POSIX_THREAD_CPUTIME": 200809,
+      "_POSIX_DEVICE_SPECIFIC": null,
+      "_POSIX_DEVICE_SPECIFIC_R": null,
+      "_POSIX_FD_MGMT": null,
+      "_POSIX_FIFO": null,
+      "_POSIX_PIPE": null,
+      "_POSIX_FILE_ATTRIBUTES": null,
+      "_POSIX_FILE_LOCKING": null,
+      "_POSIX_FILE_SYSTEM": null,
+      "_POSIX_MONOTONIC_CLOCK": 200809,
+      "_POSIX_MULTI_PROCESS": null,
+      "_POSIX_SINGLE_PROCESS": null,
+      "_POSIX_NETWORKING": null,
+      "_POSIX_READER_WRITER_LOCKS": 200809,
+      "_POSIX_SPIN_LOCKS": 200809,
+      "_POSIX_REGEXP": 1,
+      "_REGEX_VERSION": null,
+      "_POSIX_SHELL": 1,
+      "_POSIX_SIGNALS": null,
+      "_POSIX_SPAWN": 200809,
+      "_POSIX_SPORADIC_SERVER": null,
+      "_POSIX_THREAD_SPORADIC_SERVER": null,
+      "_POSIX_SYSTEM_DATABASE": null,
+      "_POSIX_SYSTEM_DATABASE_R": null,
+      "_POSIX_TIMEOUTS": 200809,
+      "_POSIX_TYPED_MEMORY_OBJECTS": null,
+      "_POSIX_USER_GROUPS": null,
+      "_POSIX_USER_GROUPS_R": null,
+      "POSIX2_PBS": null,
+      "POSIX2_PBS_ACCOUNTING": null,
+      "POSIX2_PBS_LOCATE": null,
+      "POSIX2_PBS_TRACK": null,
+      "POSIX2_PBS_MESSAGE": null,
+      "SYMLOOP_MAX": null,
+      "STREAM_MAX": 16,
+      "AIO_LISTIO_MAX": null,
+      "AIO_MAX": null,
+      "AIO_PRIO_DELTA_MAX": 20,
+      "DELAYTIMER_MAX": 2147483647,
+      "HOST_NAME_MAX": 64,
+      "LOGIN_NAME_MAX": 256,
+      "MQ_OPEN_MAX": null,
+      "MQ_PRIO_MAX": 32768,
+      "_POSIX_DEVICE_IO": null,
+      "_POSIX_TRACE": null,
+      "_POSIX_TRACE_EVENT_FILTER": null,
+      "_POSIX_TRACE_INHERIT": null,
+      "_POSIX_TRACE_LOG": null,
+      "RTSIG_MAX": 32,
+      "SEM_NSEMS_MAX": null,
+      "SEM_VALUE_MAX": 2147483647,
+      "SIGQUEUE_MAX": 30446,
+      "FILESIZEBITS": 64,
+      "POSIX_ALLOC_SIZE_MIN": 4096,
+      "POSIX_REC_INCR_XFER_SIZE": null,
+      "POSIX_REC_MAX_XFER_SIZE": null,
+      "POSIX_REC_MIN_XFER_SIZE": 4096,
+      "POSIX_REC_XFER_ALIGN": 4096,
+      "SYMLINK_MAX": null,
+      "GNU_LIBC_VERSION": "glibc 2.34",
+      "GNU_LIBPTHREAD_VERSION": "NPTL 2.34",
+      "POSIX2_SYMLINKS": 1,
+      "LEVEL1_ICACHE_SIZE": 32768,
+      "LEVEL1_ICACHE_ASSOC": null,
+      "LEVEL1_ICACHE_LINESIZE": 64,
+      "LEVEL1_DCACHE_SIZE": 32768,
+      "LEVEL1_DCACHE_ASSOC": 8,
+      "LEVEL1_DCACHE_LINESIZE": 64,
+      "LEVEL2_CACHE_SIZE": 262144,
+      "LEVEL2_CACHE_ASSOC": 8,
+      "LEVEL2_CACHE_LINESIZE": 64,
+      "LEVEL3_CACHE_SIZE": 47185920,
+      "LEVEL3_CACHE_ASSOC": 20,
+      "LEVEL3_CACHE_LINESIZE": 64,
+      "LEVEL4_CACHE_SIZE": null,
+      "LEVEL4_CACHE_ASSOC": null,
+      "LEVEL4_CACHE_LINESIZE": null,
+      "IPV6": 200809,
+      "RAW_SOCKETS": 200809,
+      "_POSIX_IPV6": 200809,
+      "_POSIX_RAW_SOCKETS": 200809
+    },
+    "time": {
+      "timezone": "UTC"
+    },
+    "chef_guid": "717de13b-d618-41f2-a40f-c50c1b0506d5",
+    "name": "francis91",
+    "chef_environment": "_default",
+    "recipes": [
+      "apache-server::apache-server"
+    ],
+    "expanded_run_list": [
+      "apache-server::apache-server"
+    ],
+    "roles": [
+
+    ],
+    "cookbooks": {
+      "apache-server": {
+        "version": "0.1.0"
+      }
+    }
+  },
+  "run_list": [
+    "recipe[apache-server::apache-server]"
+  ]
+}
